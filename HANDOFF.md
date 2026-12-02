@@ -641,3 +641,27 @@ The detail pages were scraped by subagents writing the markdown out with the
 Write tool. One of them reports retyping its 28 pages from the tool output rather
 than writing them byte-for-byte, so small transcription differences are possible
 (the price/size self-check above passed on all of them).
+
+## Sweep 2026-12-02
+
+118 Property Finder sale listings across all ten areas, enumerated with
+`formats: ["links"]` and read from their own detail pages (118/118 returned 200).
+118/118 carry a PF area average; 23 building sale figures (0 rejected); no
+disputed-band warnings. Price ÷ size matched the stated AED/ft² on every page.
+None of the 118 had been swept before. That is still the main blocker: see
+"The sweep cannot currently produce a deal".
+
+**Built-up area vs plot size.** A JVC townhouse page (pf-181200784) listed
+*both* "Built-up area 3,731 ft²" and "Plot size 1,872 ft²".
+`raw-from-detail-pages.mjs` read "Area" then "Plot size", so it would have used
+the plot and doubled the psf. It now prefers "Built-up area" when present. Only
+that one page had both labels; the other 58 house pages carry "Plot size" alone,
+which is still read as before.
+
+Digest: 1 Watch deal (31), a Nasma Residence 2-bed townhouse in Al Tai at
+"21% below its building". That building figure is the transform's batch
+median of five smaller 2-bed Nasma units (1,460–1,750 sqft against this
+listing's 2,016), not a portal figure. Against PF's Al Tai 2-bed average (696)
+it is 1% above market. The email said so. Batch-derived building medians
+inside a single townhouse development are vulnerable to the same size effect
+that bed banding exists to remove.

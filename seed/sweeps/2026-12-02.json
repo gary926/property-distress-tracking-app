@@ -1,0 +1,6864 @@
+[
+  {
+    "id": "pf-181024409",
+    "title": "Full Marina Views | High Floor Available",
+    "building": "Sulafa Tower",
+    "community": "Dubai Marina",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 1511,
+    "askingPrice": 2200000,
+    "listingType": "sale",
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Full Marina Views | High Floor Available",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 85,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Sulafa Tower · 3BR",
+        "date": "2026-09-13",
+        "price": 2050000,
+        "sqft": 1512,
+        "beds": 3
+      },
+      {
+        "source": "DLD",
+        "label": "Sulafa Tower · 3BR",
+        "date": "2025-03-27",
+        "price": 1860000,
+        "sqft": 1512,
+        "beds": 3
+      },
+      {
+        "source": "DLD",
+        "label": "Sulafa Tower · 3BR",
+        "date": "2024-09-12",
+        "price": 1825000,
+        "sqft": 1511,
+        "beds": 3
+      },
+      {
+        "source": "DLD",
+        "label": "Sulafa Tower · 3BR",
+        "date": "2024-06-17",
+        "price": 1851561,
+        "sqft": 1512,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-sulafa-tower-181024409.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-sulafa-tower-181024409.html"
+    },
+    "areaPsf": 2229,
+    "buildingTxnPsf": 1225,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 1142,
+    "buildingTxnHigh": 1356
+  },
+  {
+    "id": "pf-180985322",
+    "title": "POOL VIEW - READY SELLER - LOW FLOOR",
+    "building": "Marina Cove",
+    "community": "Dubai Marina",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 798,
+    "askingPrice": 2650000,
+    "listingType": "sale",
+    "areaPsf": 2179,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "POOL VIEW - READY SELLER - LOW FLOOR",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 309,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Marina Cove · 1BR",
+        "date": "2025-06-14",
+        "price": 2074888,
+        "sqft": 798,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Marina Cove · 1BR",
+        "date": "2025-02-17",
+        "price": 2098888,
+        "sqft": 798,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Marina Cove · 1BR",
+        "date": "2025-01-08",
+        "price": 2009987,
+        "sqft": 798,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Marina Cove · 1BR",
+        "date": "2024-12-16",
+        "price": 2046888,
+        "sqft": 798,
+        "beds": 1
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-marina-cove-180985322.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-marina-cove-180985322.html"
+    },
+    "buildingTxnPsf": 2600,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 2519,
+    "buildingTxnHigh": 2655
+  },
+  {
+    "id": "pf-180985249",
+    "title": "BEST LAYOUT 07 - MID FLOOR - FULL MARINA VIEW",
+    "building": "Marina Shores",
+    "community": "Dubai Marina",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 754,
+    "askingPrice": 2250000,
+    "listingType": "sale",
+    "areaPsf": 2179,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "BEST LAYOUT 07 - MID FLOOR - FULL MARINA VIEW",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 180,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Marina Shores · 1BR",
+        "date": "2026-07-01",
+        "price": 1925000,
+        "sqft": 754,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Marina Shores · 1BR",
+        "date": "2025-12-14",
+        "price": 2010000,
+        "sqft": 754,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Marina Shores · 1BR",
+        "date": "2025-07-31",
+        "price": 2000000,
+        "sqft": 754,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Marina Shores · 1BR",
+        "date": "2025-05-11",
+        "price": 1925000,
+        "sqft": 754,
+        "beds": 1
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-marina-shores-180985249.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-marina-shores-180985249.html"
+    },
+    "buildingTxnPsf": 2553,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 2546,
+    "buildingTxnHigh": 2666
+  },
+  {
+    "id": "pf-180984583",
+    "title": "LUXURY APARTMENT - STUNNING VIEW - FULLY UPGRADED",
+    "building": "Continental Tower",
+    "community": "Dubai Marina",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 1673,
+    "askingPrice": 4499999,
+    "listingType": "sale",
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "LUXURY APARTMENT - STUNNING VIEW - FULLY UPGRADED",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 272,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 3BR",
+        "date": "2026-06-24",
+        "price": 2625000,
+        "sqft": 1673,
+        "beds": 3
+      },
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 3BR",
+        "date": "2025-09-14",
+        "price": 4100000,
+        "sqft": 1764,
+        "beds": 3
+      },
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 3BR",
+        "date": "2025-06-01",
+        "price": 2650000,
+        "sqft": 1764,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-continental-tower-180984583.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-continental-tower-180984583.html"
+    },
+    "areaPsf": 2229,
+    "buildingTxnPsf": 1569,
+    "buildingTxnCount": 3,
+    "buildingTxnLow": 1502,
+    "buildingTxnHigh": 2324
+  },
+  {
+    "id": "pf-180984259",
+    "title": "UPGRADED - FULL MARINA VIEW - VACANT",
+    "building": "Continental Tower",
+    "community": "Dubai Marina",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 4,
+    "sqft": 1308,
+    "askingPrice": 3500000,
+    "listingType": "sale",
+    "buildingPsf": 2066,
+    "areaPsf": 2113,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "UPGRADED - FULL MARINA VIEW - VACANT",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 272,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 2BR",
+        "date": "2026-09-01",
+        "price": 2000000,
+        "sqft": 1307,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 2BR",
+        "date": "2026-08-23",
+        "price": 2510000,
+        "sqft": 1307,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 2BR",
+        "date": "2026-08-10",
+        "price": 2500000,
+        "sqft": 1307,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 2BR",
+        "date": "2024-11-25",
+        "price": 2195000,
+        "sqft": 1308,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-continental-tower-180984259.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-continental-tower-180984259.html"
+    },
+    "buildingTxnPsf": 1678,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 1530,
+    "buildingTxnHigh": 1920
+  },
+  {
+    "id": "pf-180984250",
+    "title": "6.67% ROI | Furnished 2BR | Big Balcony | SZR View",
+    "building": "La Riviera",
+    "community": "Dubai Marina",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 982,
+    "askingPrice": 1425000,
+    "listingType": "sale",
+    "areaPsf": 2113,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "6.67% ROI | Furnished 2BR | Big Balcony | SZR View",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 207,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "La Riviera · 2BR",
+        "date": "2026-11-16",
+        "price": 1350000,
+        "sqft": 982,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "La Riviera · 2BR",
+        "date": "2025-07-31",
+        "price": 1625000,
+        "sqft": 982,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "La Riviera · 2BR",
+        "date": "2025-04-06",
+        "price": 1480000,
+        "sqft": 982,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "La Riviera · 2BR",
+        "date": "2024-09-03",
+        "price": 1410000,
+        "sqft": 982,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-la-riviera-180984250.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-la-riviera-180984250.html"
+    },
+    "buildingTxnPsf": 1436,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 1375,
+    "buildingTxnHigh": 1655
+  },
+  {
+    "id": "pf-180984168",
+    "title": "FULL MARINA VIEW - UPGRADED - BEST PRICE",
+    "building": "Continental Tower",
+    "community": "Dubai Marina",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 967,
+    "askingPrice": 2000000,
+    "listingType": "sale",
+    "areaPsf": 2179,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "FULL MARINA VIEW - UPGRADED - BEST PRICE",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 272,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 1BR",
+        "date": "2026-09-24",
+        "price": 1550000,
+        "sqft": 967,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 1BR",
+        "date": "2026-07-30",
+        "price": 1750000,
+        "sqft": 1143,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 1BR",
+        "date": "2025-02-12",
+        "price": 1410000,
+        "sqft": 771,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 1BR",
+        "date": "2024-12-23",
+        "price": 1300000,
+        "sqft": 788,
+        "beds": 1
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-continental-tower-180984168.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-continental-tower-180984168.html"
+    },
+    "buildingTxnPsf": 1603,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 1344,
+    "buildingTxnHigh": 1829
+  },
+  {
+    "id": "pf-180982760",
+    "title": "VACANT - UPGRADED - FULL MARINA VIEW",
+    "building": "Continental Tower",
+    "community": "Dubai Marina",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 4,
+    "sqft": 1307,
+    "askingPrice": 2700000,
+    "listingType": "sale",
+    "buildingPsf": 2066,
+    "areaPsf": 2113,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "VACANT - UPGRADED - FULL MARINA VIEW",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 272,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 2BR",
+        "date": "2026-09-01",
+        "price": 2000000,
+        "sqft": 1307,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 2BR",
+        "date": "2026-08-10",
+        "price": 2500000,
+        "sqft": 1307,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 2BR",
+        "date": "2026-04-19",
+        "price": 2600000,
+        "sqft": 1307,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 2BR",
+        "date": "2026-02-04",
+        "price": 2200000,
+        "sqft": 1307,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-continental-tower-180982760.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-continental-tower-180982760.html"
+    },
+    "buildingTxnPsf": 1683,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 1530,
+    "buildingTxnHigh": 1989
+  },
+  {
+    "id": "pf-180982491",
+    "title": "FULL MARINA VIEW - RENTED - FURNISHED",
+    "building": "Continental Tower",
+    "community": "Dubai Marina",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 4,
+    "sqft": 1307,
+    "askingPrice": 2600000,
+    "listingType": "sale",
+    "buildingPsf": 2066,
+    "areaPsf": 2113,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "FULL MARINA VIEW - RENTED - FURNISHED",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 272,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 2BR",
+        "date": "2026-09-01",
+        "price": 2000000,
+        "sqft": 1307,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 2BR",
+        "date": "2026-08-10",
+        "price": 2500000,
+        "sqft": 1307,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 2BR",
+        "date": "2026-04-19",
+        "price": 2600000,
+        "sqft": 1307,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Continental Tower · 2BR",
+        "date": "2026-02-04",
+        "price": 2200000,
+        "sqft": 1307,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-continental-tower-180982491.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-continental-tower-180982491.html"
+    },
+    "buildingTxnPsf": 1683,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 1530,
+    "buildingTxnHigh": 1989
+  },
+  {
+    "id": "pf-180981687",
+    "title": "CORNER UNIT | WATER VIEW | GOOD DEAL",
+    "building": "Marina Shores",
+    "community": "Dubai Marina",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1189,
+    "askingPrice": 3000000,
+    "listingType": "sale",
+    "areaPsf": 2113,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "CORNER UNIT | WATER VIEW | GOOD DEAL",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 180,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Marina Shores · 2BR",
+        "date": "2026-11-24",
+        "price": 3505000,
+        "sqft": 1190,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Marina Shores · 2BR",
+        "date": "2026-04-19",
+        "price": 3195888,
+        "sqft": 1189,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Marina Shores · 2BR",
+        "date": "2025-09-21",
+        "price": 3460000,
+        "sqft": 1189,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Marina Shores · 2BR",
+        "date": "2025-01-06",
+        "price": 3450000,
+        "sqft": 1190,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-marina-shores-180981687.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-marina-shores-180981687.html"
+    },
+    "buildingTxnPsf": 2899,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 2688,
+    "buildingTxnHigh": 2945
+  },
+  {
+    "id": "pf-180980552",
+    "title": "Luxury | Prime Location | Resale",
+    "building": "Franck Muller Vanguard",
+    "community": "Dubai Marina",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 1,
+    "baths": 2,
+    "sqft": 645,
+    "askingPrice": 1950000,
+    "listingType": "sale",
+    "areaPsf": 2179,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Luxury | Prime Location | Resale",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 310,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Franck Muller Vanguard · 1BR",
+        "date": "2025-08-10",
+        "price": 1634772,
+        "sqft": 644,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Franck Muller Vanguard · 1BR",
+        "date": "2025-07-22",
+        "price": 1856532,
+        "sqft": 644,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Franck Muller Vanguard · 1BR",
+        "date": "2025-07-20",
+        "price": 1822943,
+        "sqft": 644,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Franck Muller Vanguard · 1BR",
+        "date": "2025-07-16",
+        "price": 1738452,
+        "sqft": 644,
+        "beds": 1
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-franck-muller-vanguard-180980552.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-franck-muller-vanguard-180980552.html"
+    },
+    "buildingTxnPsf": 2801,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 2538,
+    "buildingTxnHigh": 2883
+  },
+  {
+    "id": "pf-180976720",
+    "title": "Fully Furnished | Luxury Living | Low Floor",
+    "building": "Damac Heights",
+    "community": "Dubai Marina",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1341,
+    "askingPrice": 2400000,
+    "listingType": "sale",
+    "areaPsf": 2113,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Fully Furnished | Luxury Living | Low Floor",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 138,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Damac Heights · 2BR",
+        "date": "2026-11-24",
+        "price": 2500000,
+        "sqft": 1340,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Damac Heights · 2BR",
+        "date": "2026-04-21",
+        "price": 2900000,
+        "sqft": 1315,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Damac Heights · 2BR",
+        "date": "2025-04-09",
+        "price": 2050000,
+        "sqft": 1351,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Damac Heights · 2BR",
+        "date": "2024-11-14",
+        "price": 2940000,
+        "sqft": 1370,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-damac-heights-180976720.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-dubai-marina-damac-heights-180976720.html"
+    },
+    "buildingTxnPsf": 2146,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 1517,
+    "buildingTxnHigh": 2410
+  },
+  {
+    "id": "pf-181041044",
+    "title": "Furnished | City View | Smart Home",
+    "building": "The Paragon by IGO",
+    "community": "Business Bay",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 631,
+    "askingPrice": 1150000,
+    "listingType": "sale",
+    "areaPsf": 2082,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Furnished | City View | Smart Home",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 99,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Bayz 101 by Danube · 1BR",
+        "date": "2026-12-02",
+        "price": 2618000,
+        "sqft": 753,
+        "beds": 1
+      },
+      {
+        "source": "Listing avg",
+        "label": "Avarra by Palace · 1BR",
+        "date": "2026-12-02",
+        "price": 3260888,
+        "sqft": 828,
+        "beds": 1
+      },
+      {
+        "source": "Listing avg",
+        "label": "Bayz 102 by Danube · 1BR",
+        "date": "2026-12-02",
+        "price": 2604060,
+        "sqft": 749,
+        "beds": 1
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-the-paragon-by-igo-181041044.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-the-paragon-by-igo-181041044.html"
+    }
+  },
+  {
+    "id": "pf-181028671",
+    "title": "Modern | High ROI | Ready",
+    "building": "Aykon City Tower C",
+    "community": "Business Bay",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 0,
+    "baths": 1,
+    "sqft": 489,
+    "askingPrice": 950000,
+    "listingType": "sale",
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Modern | High ROI | Ready",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 175,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Aykon City Tower C · Studio",
+        "date": "2026-10-02",
+        "price": 780000,
+        "sqft": 485,
+        "beds": 0
+      },
+      {
+        "source": "DLD",
+        "label": "Aykon City Tower C · Studio",
+        "date": "2025-12-11",
+        "price": 880000,
+        "sqft": 489,
+        "beds": 0
+      },
+      {
+        "source": "DLD",
+        "label": "Aykon City Tower C · Studio",
+        "date": "2025-11-04",
+        "price": 825000,
+        "sqft": 489,
+        "beds": 0
+      },
+      {
+        "source": "DLD",
+        "label": "Aykon City Tower C · Studio",
+        "date": "2024-12-15",
+        "price": 1007558,
+        "sqft": 489,
+        "beds": 0
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-aykon-city-aykon-city-tower-c-181028671.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-aykon-city-aykon-city-tower-c-181028671.html"
+    },
+    "areaPsf": 2288,
+    "buildingTxnPsf": 1687,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 1608,
+    "buildingTxnHigh": 2060
+  },
+  {
+    "id": "pf-181025002",
+    "title": "Spacious 1BR + Office + High ROI & Flexible Plan",
+    "building": "Bayz 101 by Danube",
+    "community": "Business Bay",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 1,
+    "baths": 2,
+    "sqft": 753,
+    "askingPrice": 2618000,
+    "listingType": "sale",
+    "areaPsf": 2082,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Spacious 1BR + Office + High ROI & Flexible Plan",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 18,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Bayz 101 by Danube · 1BR",
+        "date": "2026-09-08",
+        "price": 2613660,
+        "sqft": 753,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Bayz 101 by Danube · 1BR",
+        "date": "2026-08-24",
+        "price": 2332440,
+        "sqft": 753,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Bayz 101 by Danube · 1BR",
+        "date": "2026-04-29",
+        "price": 2268630,
+        "sqft": 753,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Bayz 101 by Danube · 1BR",
+        "date": "2026-03-24",
+        "price": 2426480,
+        "sqft": 753,
+        "beds": 1
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-bayz-101-by-danube-181025002.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-bayz-101-by-danube-181025002.html"
+    },
+    "buildingTxnPsf": 3222,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 3013,
+    "buildingTxnHigh": 3471
+  },
+  {
+    "id": "pf-181024794",
+    "title": "Spacious 2BR | High ROI | Sea View",
+    "building": "Bayz 101 by Danube",
+    "community": "Business Bay",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 3,
+    "sqft": 1054,
+    "askingPrice": 3190000,
+    "listingType": "sale",
+    "areaPsf": 2261,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Spacious 2BR | High ROI | Sea View",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 18,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Bayz 101 by Danube · 2BR",
+        "date": "2025-11-12",
+        "price": 3187200,
+        "sqft": 1054,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Bayz 101 by Danube · 2BR",
+        "date": "2025-10-14",
+        "price": 2894000,
+        "sqft": 1054,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Bayz 101 by Danube · 2BR",
+        "date": "2025-05-23",
+        "price": 2858000,
+        "sqft": 1054,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Bayz 101 by Danube · 2BR",
+        "date": "2025-05-22",
+        "price": 2883000,
+        "sqft": 1054,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-bayz-101-by-danube-181024794.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-bayz-101-by-danube-181024794.html"
+    },
+    "buildingTxnPsf": 2746,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 2712,
+    "buildingTxnHigh": 3117
+  },
+  {
+    "id": "pf-181023979",
+    "title": "Prestigious Unit| Quite Luxury|Premium-High Floor",
+    "building": "Avarra by Palace",
+    "community": "Business Bay",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 1,
+    "baths": 2,
+    "sqft": 828,
+    "askingPrice": 3260888,
+    "listingType": "sale",
+    "areaPsf": 2082,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Prestigious Unit| Quite Luxury|Premium-High Floor",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 30,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Avarra by Palace · 1BR",
+        "date": "2026-03-24",
+        "price": 3218888,
+        "sqft": 828,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Avarra by Palace · 1BR",
+        "date": "2026-03-16",
+        "price": 3161949,
+        "sqft": 827,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Avarra by Palace · 1BR",
+        "date": "2026-01-26",
+        "price": 3147650,
+        "sqft": 828,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Avarra by Palace · 1BR",
+        "date": "2026-01-22",
+        "price": 3246888,
+        "sqft": 828,
+        "beds": 1
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-avarra-by-palace-181023979.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-avarra-by-palace-181023979.html"
+    },
+    "buildingTxnPsf": 3883,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 3802,
+    "buildingTxnHigh": 3921
+  },
+  {
+    "id": "pf-181020995",
+    "title": "Branded Luxury| High-Floor 4BR |Breathtaking Views",
+    "building": "Avarra by Palace",
+    "community": "Business Bay",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 4,
+    "baths": 5,
+    "sqft": 4226,
+    "askingPrice": 13730888,
+    "listingType": "sale",
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Branded Luxury| High-Floor 4BR |Breathtaking Views",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 30,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Avarra by Palace · 4BR",
+        "date": "2026-10-26",
+        "price": 13906888,
+        "sqft": 4226,
+        "beds": 4
+      },
+      {
+        "source": "DLD",
+        "label": "Avarra by Palace · 4BR",
+        "date": "2026-10-15",
+        "price": 13762888,
+        "sqft": 4435,
+        "beds": 4
+      },
+      {
+        "source": "DLD",
+        "label": "Avarra by Palace · 4BR",
+        "date": "2026-02-11",
+        "price": 13994888,
+        "sqft": 4226,
+        "beds": 4
+      },
+      {
+        "source": "DLD",
+        "label": "Avarra by Palace · 4BR",
+        "date": "2026-01-18",
+        "price": 13520532,
+        "sqft": 4226,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-avarra-by-palace-181020995.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-avarra-by-palace-181020995.html"
+    },
+    "areaPsf": 3703,
+    "buildingTxnPsf": 3219,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 3103,
+    "buildingTxnHigh": 3312
+  },
+  {
+    "id": "pf-181018998",
+    "title": "Fully Furnished 2BR | Private Pool | Prime Area",
+    "building": "Bayz 102 by Danube",
+    "community": "Business Bay",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 3,
+    "sqft": 1218,
+    "askingPrice": 3295000,
+    "listingType": "sale",
+    "areaPsf": 2261,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Fully Furnished 2BR | Private Pool | Prime Area",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 19,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Bayz 102 by Danube · 2BR",
+        "date": "2026-06-24",
+        "price": 3383127,
+        "sqft": 1218,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Bayz 102 by Danube · 2BR",
+        "date": "2026-06-24",
+        "price": 3383503,
+        "sqft": 1218,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Bayz 102 by Danube · 2BR",
+        "date": "2025-11-06",
+        "price": 2972080,
+        "sqft": 1218,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Bayz 102 by Danube · 2BR",
+        "date": "2025-08-26",
+        "price": 3130000,
+        "sqft": 1218,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-bayz-102-by-danube-181018998.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-bayz-102-by-danube-181018998.html"
+    },
+    "buildingTxnPsf": 2570,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 2429,
+    "buildingTxnHigh": 2778
+  },
+  {
+    "id": "pf-181018473",
+    "title": "Prime Location | Flex 1BHK | 1% Payment",
+    "building": "Bayz 102 by Danube",
+    "community": "Business Bay",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 1,
+    "baths": 2,
+    "sqft": 749,
+    "askingPrice": 2604060,
+    "listingType": "sale",
+    "areaPsf": 2082,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Prime Location | Flex 1BHK | 1% Payment",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 19,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Bayz 102 by Danube · 1BR",
+        "date": "2026-11-26",
+        "price": 2605000,
+        "sqft": 749,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Bayz 102 by Danube · 1BR",
+        "date": "2026-11-02",
+        "price": 2625000,
+        "sqft": 749,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Bayz 102 by Danube · 1BR",
+        "date": "2026-11-02",
+        "price": 2601000,
+        "sqft": 749,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Bayz 102 by Danube · 1BR",
+        "date": "2026-10-07",
+        "price": 2615280,
+        "sqft": 749,
+        "beds": 1
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-bayz-102-by-danube-181018473.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-bayz-102-by-danube-181018473.html"
+    },
+    "buildingTxnPsf": 3478,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 3060,
+    "buildingTxnHigh": 3505
+  },
+  {
+    "id": "pf-181018187",
+    "title": "Spacious Layout | Vacant | High ROI",
+    "building": "Peninsula Three",
+    "community": "Business Bay",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 657,
+    "askingPrice": 1900000,
+    "listingType": "sale",
+    "areaPsf": 2082,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Spacious Layout | Vacant | High ROI",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 39,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Peninsula Three · 1BR",
+        "date": "2026-05-19",
+        "price": 1675000,
+        "sqft": 657,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Peninsula Three · 1BR",
+        "date": "2026-05-12",
+        "price": 1650000,
+        "sqft": 657,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Peninsula Three · 1BR",
+        "date": "2026-04-30",
+        "price": 1620000,
+        "sqft": 657,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Peninsula Three · 1BR",
+        "date": "2026-04-09",
+        "price": 1663000,
+        "sqft": 657,
+        "beds": 1
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-peninsula-peninsula-three-181018187.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-peninsula-peninsula-three-181018187.html"
+    },
+    "buildingTxnPsf": 2511,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 2374,
+    "buildingTxnHigh": 2549
+  },
+  {
+    "id": "pf-180991702",
+    "title": "Fully Furnished | Best Offer | Waterfront Living",
+    "building": "Damac Maison Canal Views",
+    "community": "Business Bay",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 3,
+    "sqft": 1384,
+    "askingPrice": 2000000,
+    "listingType": "sale",
+    "areaPsf": 2261,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Fully Furnished | Best Offer | Waterfront Living",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 26,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Damac Maison Canal Views · 2BR",
+        "date": "2026-04-19",
+        "price": 1955000,
+        "sqft": 1337,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Damac Maison Canal Views · 2BR",
+        "date": "2025-11-04",
+        "price": 2300000,
+        "sqft": 1384,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Damac Maison Canal Views · 2BR",
+        "date": "2025-05-19",
+        "price": 2000000,
+        "sqft": 1337,
+        "beds": 2
+      },
+      {
+        "source": "DLD",
+        "label": "Damac Maison Canal Views · 2BR",
+        "date": "2025-03-10",
+        "price": 1975000,
+        "sqft": 1385,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-damac-maison-canal-views-180991702.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-damac-maison-canal-views-180991702.html"
+    },
+    "buildingTxnPsf": 1496,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 1426,
+    "buildingTxnHigh": 1662
+  },
+  {
+    "id": "pf-180981331",
+    "title": "Cozy Studio | Fully Furnished | Vacant | High ROI",
+    "building": "Aykon City Tower B",
+    "community": "Business Bay",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 0,
+    "baths": 1,
+    "sqft": 416,
+    "askingPrice": 690000,
+    "listingType": "sale",
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Cozy Studio | Fully Furnished | Vacant | High ROI",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 174,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Aykon City Tower B · Studio",
+        "date": "2026-06-17",
+        "price": 641555,
+        "sqft": 413,
+        "beds": 0
+      },
+      {
+        "source": "DLD",
+        "label": "Aykon City Tower B · Studio",
+        "date": "2026-05-07",
+        "price": 698360,
+        "sqft": 413,
+        "beds": 0
+      },
+      {
+        "source": "DLD",
+        "label": "Aykon City Tower B · Studio",
+        "date": "2026-05-07",
+        "price": 698360,
+        "sqft": 413,
+        "beds": 0
+      },
+      {
+        "source": "DLD",
+        "label": "Aykon City Tower B · Studio",
+        "date": "2025-04-27",
+        "price": 815000,
+        "sqft": 415,
+        "beds": 0
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-aykon-city-aykon-city-tower-b-180981331.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-aykon-city-aykon-city-tower-b-180981331.html"
+    },
+    "areaPsf": 2288,
+    "buildingTxnPsf": 1691,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 1553,
+    "buildingTxnHigh": 1964
+  },
+  {
+    "id": "pf-180979018",
+    "title": "1 Bedroom | Unfurnished | High Floor | Spacious",
+    "building": "Executive Tower B",
+    "community": "Business Bay",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 1,
+    "baths": 2,
+    "sqft": 1356,
+    "askingPrice": 1750000,
+    "listingType": "sale",
+    "areaPsf": 2082,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "1 Bedroom | Unfurnished | High Floor | Spacious",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 165,
+    "comps": [
+      {
+        "source": "DLD",
+        "label": "Executive Tower B · 1BR",
+        "date": "2026-11-19",
+        "price": 1315000,
+        "sqft": 1356,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Executive Tower B · 1BR",
+        "date": "2026-07-16",
+        "price": 1700000,
+        "sqft": 1356,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Executive Tower B · 1BR",
+        "date": "2026-04-21",
+        "price": 1720000,
+        "sqft": 1356,
+        "beds": 1
+      },
+      {
+        "source": "DLD",
+        "label": "Executive Tower B · 1BR",
+        "date": "2026-02-03",
+        "price": 1750000,
+        "sqft": 1356,
+        "beds": 1
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-executive-towers-executive-tower-b-180979018.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-business-bay-executive-towers-executive-tower-b-180979018.html"
+    },
+    "buildingTxnPsf": 1268,
+    "buildingTxnCount": 5,
+    "buildingTxnLow": 970,
+    "buildingTxnHigh": 1291
+  },
+  {
+    "id": "pf-181451875",
+    "title": "Corner | With Study Room | Resort-Style Amenities",
+    "building": "10 Oxford",
+    "community": "Jumeirah Village Circle (JVC)",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1345,
+    "askingPrice": 2150000,
+    "listingType": "sale",
+    "areaPsf": 1309,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Corner | With Study Room | Resort-Style Amenities",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 35,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Binghatti Amber · 2BR",
+        "date": "2026-12-02",
+        "price": 2050000,
+        "sqft": 1721,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Binghatti Orchid · 2BR",
+        "date": "2026-12-02",
+        "price": 1725000,
+        "sqft": 1160,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Binghatti Royale · 2BR",
+        "date": "2026-12-02",
+        "price": 2200000,
+        "sqft": 1738,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-10-10-oxford-181451875.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-10-10-oxford-181451875.html"
+    }
+  },
+  {
+    "id": "pf-181448672",
+    "title": "Brand New | Prime Location | Modern Unit",
+    "building": "Lucky Royale Residence",
+    "community": "Jumeirah Village Circle (JVC)",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 0,
+    "baths": 1,
+    "sqft": 411,
+    "askingPrice": 650000,
+    "listingType": "sale",
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Brand New | Prime Location | Modern Unit",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 318,
+    "comps": [],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-10-lucky-royale-residence-181448672.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-10-lucky-royale-residence-181448672.html"
+    },
+    "areaPsf": 1602
+  },
+  {
+    "id": "pf-181445302",
+    "title": "Stylish | Sophisticated | Urban",
+    "building": "Binghatti Amber",
+    "community": "Jumeirah Village Circle (JVC)",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 3,
+    "sqft": 1721,
+    "askingPrice": 2050000,
+    "listingType": "sale",
+    "areaPsf": 1309,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Stylish | Sophisticated | Urban",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 1,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "10 Oxford · 2BR",
+        "date": "2026-12-02",
+        "price": 2150000,
+        "sqft": 1345,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Binghatti Orchid · 2BR",
+        "date": "2026-12-02",
+        "price": 1725000,
+        "sqft": 1160,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Binghatti Royale · 2BR",
+        "date": "2026-12-02",
+        "price": 2200000,
+        "sqft": 1738,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-11-binghatti-amber-181445302.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-11-binghatti-amber-181445302.html"
+    }
+  },
+  {
+    "id": "pf-181445714",
+    "title": "Elegant Unit | Brand New | Prime Location",
+    "building": "Binghatti Orchid",
+    "community": "Jumeirah Village Circle (JVC)",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1160,
+    "askingPrice": 1725000,
+    "listingType": "sale",
+    "areaPsf": 1309,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Elegant Unit | Brand New | Prime Location",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 115,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "10 Oxford · 2BR",
+        "date": "2026-12-02",
+        "price": 2150000,
+        "sqft": 1345,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Binghatti Amber · 2BR",
+        "date": "2026-12-02",
+        "price": 2050000,
+        "sqft": 1721,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Binghatti Royale · 2BR",
+        "date": "2026-12-02",
+        "price": 2200000,
+        "sqft": 1738,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-10-binghatti-orchid-181445714.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-10-binghatti-orchid-181445714.html"
+    }
+  },
+  {
+    "id": "pf-181442084",
+    "title": "Motivated Seller | Fully Furnished | Brand New",
+    "building": "Neva Residences",
+    "community": "Jumeirah Village Circle (JVC)",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 1,
+    "baths": 2,
+    "sqft": 863,
+    "askingPrice": 1010000,
+    "listingType": "sale",
+    "areaPsf": 1340,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [
+      "motivated seller"
+    ],
+    "description": "Motivated Seller | Fully Furnished | Brand New",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 15,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Belgravia 3B · 1BR",
+        "date": "2026-12-02",
+        "price": 1200000,
+        "sqft": 834,
+        "beds": 1
+      },
+      {
+        "source": "Listing avg",
+        "label": "Binghatti Onyx · 1BR",
+        "date": "2026-12-02",
+        "price": 1200000,
+        "sqft": 629,
+        "beds": 1
+      },
+      {
+        "source": "Listing avg",
+        "label": "Joya Verde Residences · 1BR",
+        "date": "2026-12-02",
+        "price": 750000,
+        "sqft": 714,
+        "beds": 1
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-16-neva-residences-181442084.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-16-neva-residences-181442084.html"
+    }
+  },
+  {
+    "id": "pf-181200784",
+    "title": "\\+ Maid | with Private Elevator | Vacant",
+    "building": "Moonbay Villas",
+    "community": "Jumeirah Village Circle (JVC)",
+    "emirate": "Dubai",
+    "type": "Townhouse",
+    "beds": 4,
+    "baths": 6,
+    "sqft": 3731,
+    "askingPrice": 3500000,
+    "listingType": "sale",
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "\\+ Maid | with Private Elevator | Vacant",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 296,
+    "comps": [],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-dubai-jumeirah-village-circle-district-15-moonbay-villas-181200784.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-dubai-jumeirah-village-circle-district-15-moonbay-villas-181200784.html"
+    },
+    "areaPsf": 1669
+  },
+  {
+    "id": "pf-181041549",
+    "title": "Furnished | Modern Unit | Private Pool",
+    "building": "Binghatti Royale",
+    "community": "Jumeirah Village Circle (JVC)",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 3,
+    "sqft": 1738,
+    "askingPrice": 2200000,
+    "listingType": "sale",
+    "areaPsf": 1309,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Furnished | Modern Unit | Private Pool",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 134,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "10 Oxford · 2BR",
+        "date": "2026-12-02",
+        "price": 2150000,
+        "sqft": 1345,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Binghatti Amber · 2BR",
+        "date": "2026-12-02",
+        "price": 2050000,
+        "sqft": 1721,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Binghatti Orchid · 2BR",
+        "date": "2026-12-02",
+        "price": 1725000,
+        "sqft": 1160,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-18-binghatti-royale-181041549.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-18-binghatti-royale-181041549.html"
+    }
+  },
+  {
+    "id": "pf-181041544",
+    "title": "High ROI | Tenanted | Modern and Spacious Layout",
+    "building": "Belgravia 3B",
+    "community": "Jumeirah Village Circle (JVC)",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 834,
+    "askingPrice": 1200000,
+    "listingType": "sale",
+    "areaPsf": 1340,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "High ROI | Tenanted | Modern and Spacious Layout",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 338,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Neva Residences · 1BR",
+        "date": "2026-12-02",
+        "price": 1010000,
+        "sqft": 863,
+        "beds": 1
+      },
+      {
+        "source": "Listing avg",
+        "label": "Binghatti Onyx · 1BR",
+        "date": "2026-12-02",
+        "price": 1200000,
+        "sqft": 629,
+        "beds": 1
+      },
+      {
+        "source": "Listing avg",
+        "label": "Joya Verde Residences · 1BR",
+        "date": "2026-12-02",
+        "price": 750000,
+        "sqft": 714,
+        "beds": 1
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-15-belgravia-3-belgravia-3b-181041544.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-15-belgravia-3-belgravia-3b-181041544.html"
+    }
+  },
+  {
+    "id": "pf-181041543",
+    "title": "Vacant | Spacious Unit | Brand New",
+    "building": "Esplora",
+    "community": "Jumeirah Village Circle (JVC)",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 3,
+    "sqft": 1135,
+    "askingPrice": 1550000,
+    "listingType": "sale",
+    "areaPsf": 1309,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Vacant | Spacious Unit | Brand New",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 6,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "10 Oxford · 2BR",
+        "date": "2026-12-02",
+        "price": 2150000,
+        "sqft": 1345,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Binghatti Amber · 2BR",
+        "date": "2026-12-02",
+        "price": 2050000,
+        "sqft": 1721,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Binghatti Orchid · 2BR",
+        "date": "2026-12-02",
+        "price": 1725000,
+        "sqft": 1160,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-18-esplora-181041543.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-18-esplora-181041543.html"
+    }
+  },
+  {
+    "id": "pf-181041100",
+    "title": "Furnished | Community View | Spacious Layout",
+    "building": "Binghatti Onyx",
+    "community": "Jumeirah Village Circle (JVC)",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 1,
+    "baths": 2,
+    "sqft": 629,
+    "askingPrice": 1200000,
+    "listingType": "sale",
+    "areaPsf": 1340,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Furnished | Community View | Spacious Layout",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 304,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Neva Residences · 1BR",
+        "date": "2026-12-02",
+        "price": 1010000,
+        "sqft": 863,
+        "beds": 1
+      },
+      {
+        "source": "Listing avg",
+        "label": "Belgravia 3B · 1BR",
+        "date": "2026-12-02",
+        "price": 1200000,
+        "sqft": 834,
+        "beds": 1
+      },
+      {
+        "source": "Listing avg",
+        "label": "Joya Verde Residences · 1BR",
+        "date": "2026-12-02",
+        "price": 750000,
+        "sqft": 714,
+        "beds": 1
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-15-binghatti-onyx-181041100.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-15-binghatti-onyx-181041100.html"
+    }
+  },
+  {
+    "id": "pf-181037034",
+    "title": "Rented | Semi Furnished | Negotiable",
+    "building": "Joya Verde Residences",
+    "community": "Jumeirah Village Circle (JVC)",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 714,
+    "askingPrice": 750000,
+    "listingType": "sale",
+    "areaPsf": 1340,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Rented | Semi Furnished | Negotiable",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 198,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Neva Residences · 1BR",
+        "date": "2026-12-02",
+        "price": 1010000,
+        "sqft": 863,
+        "beds": 1
+      },
+      {
+        "source": "Listing avg",
+        "label": "Belgravia 3B · 1BR",
+        "date": "2026-12-02",
+        "price": 1200000,
+        "sqft": 834,
+        "beds": 1
+      },
+      {
+        "source": "Listing avg",
+        "label": "Binghatti Onyx · 1BR",
+        "date": "2026-12-02",
+        "price": 1200000,
+        "sqft": 629,
+        "beds": 1
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-11-joya-verde-residences-181037034.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-11-joya-verde-residences-181037034.html"
+    }
+  },
+  {
+    "id": "pf-181037010",
+    "title": "Prime Location | Guaranteed 8% ROI | Furnished",
+    "building": "DMS Building",
+    "community": "Jumeirah Village Circle (JVC)",
+    "emirate": "Dubai",
+    "type": "Apartment",
+    "beds": 1,
+    "baths": 2,
+    "sqft": 695,
+    "askingPrice": 980000,
+    "listingType": "sale",
+    "areaPsf": 1340,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Prime Location | Guaranteed 8% ROI | Furnished",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 354,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Neva Residences · 1BR",
+        "date": "2026-12-02",
+        "price": 1010000,
+        "sqft": 863,
+        "beds": 1
+      },
+      {
+        "source": "Listing avg",
+        "label": "Belgravia 3B · 1BR",
+        "date": "2026-12-02",
+        "price": 1200000,
+        "sqft": 834,
+        "beds": 1
+      },
+      {
+        "source": "Listing avg",
+        "label": "Binghatti Onyx · 1BR",
+        "date": "2026-12-02",
+        "price": 1200000,
+        "sqft": 629,
+        "beds": 1
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-14-dms-building-181037010.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-dubai-jumeirah-village-circle-district-14-dms-building-181037010.html"
+    }
+  },
+  {
+    "id": "pf-180978144",
+    "title": "Great Deal|Fully Furnished|High Floor|Invest Now",
+    "building": "Beach Towers",
+    "community": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "type": "Apartment",
+    "beds": 1,
+    "baths": 2,
+    "sqft": 850,
+    "askingPrice": 1599000,
+    "listingType": "sale",
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Great Deal|Fully Furnished|High Floor|Invest Now",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 63,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "The Gate Tower 3 · 1BR",
+        "date": "2026-12-02",
+        "price": 1300000,
+        "sqft": 693,
+        "beds": 1
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-shams-abu-dhabi-beach-towers-180978144.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-shams-abu-dhabi-beach-towers-180978144.html"
+    },
+    "areaPsf": 1721
+  },
+  {
+    "id": "pf-180970893",
+    "title": "Priced to Sell | Luxury Furnished | Prime Location",
+    "building": "SAAS Heights",
+    "community": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "type": "Apartment",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 3732,
+    "askingPrice": 5350000,
+    "listingType": "sale",
+    "areaPsf": 1529,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Priced to Sell | Luxury Furnished | Prime Location",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 324,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Thoraya · 3BR",
+        "date": "2026-12-02",
+        "price": 5500000,
+        "sqft": 3487,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Reem Island · 3BR",
+        "date": "2026-12-02",
+        "price": 3731000,
+        "sqft": 2600,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-saas-heights-180970893.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-saas-heights-180970893.html"
+    }
+  },
+  {
+    "id": "pf-180970861",
+    "title": "Luxurious Living |Prime Location |Moder Layout",
+    "building": "Thoraya",
+    "community": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "type": "Townhouse",
+    "beds": 3,
+    "baths": 5,
+    "sqft": 3487,
+    "askingPrice": 5500000,
+    "listingType": "sale",
+    "areaPsf": 1603,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Luxurious Living |Prime Location |Moder Layout",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 8,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "SAAS Heights · 3BR",
+        "date": "2026-12-02",
+        "price": 5350000,
+        "sqft": 3732,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Reem Island · 3BR",
+        "date": "2026-12-02",
+        "price": 3731000,
+        "sqft": 2600,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-abu-dhabi-al-reem-island-maysan-thoraya-180970861.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-abu-dhabi-al-reem-island-maysan-thoraya-180970861.html"
+    }
+  },
+  {
+    "id": "pf-180970767",
+    "title": "Spacious Layout Prime Location |Great Investment",
+    "building": "Hydra Avenue Towers",
+    "community": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "type": "Apartment",
+    "beds": 0,
+    "baths": 1,
+    "sqft": 570,
+    "askingPrice": 789000,
+    "listingType": "sale",
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Spacious Layout Prime Location |Great Investment",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 24,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Hydra Avenue Towers · Studio",
+        "date": "2026-12-02",
+        "price": 900000,
+        "sqft": 556,
+        "beds": 0
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-city-of-lights-hydra-avenue-towers-180970767.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-city-of-lights-hydra-avenue-towers-180970767.html"
+    },
+    "areaPsf": 2051
+  },
+  {
+    "id": "pf-180968693",
+    "title": "Mangrove View | High Floor-2BR Apartment | Vacant",
+    "building": "Sun Tower",
+    "community": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1242,
+    "askingPrice": 2200000,
+    "listingType": "sale",
+    "areaPsf": 1652,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Mangrove View | High Floor-2BR Apartment | Vacant",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 151,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "The Wave · 2BR",
+        "date": "2026-12-02",
+        "price": 1850000,
+        "sqft": 1281,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Sun Tower · 2BR",
+        "date": "2026-12-02",
+        "price": 2179999,
+        "sqft": 1327,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "MAG 5 · 2BR",
+        "date": "2026-12-02",
+        "price": 2700000,
+        "sqft": 1722,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-shams-abu-dhabi-sun-tower-180968693.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-shams-abu-dhabi-sun-tower-180968693.html"
+    }
+  },
+  {
+    "id": "pf-180967746",
+    "title": "No Commission | Hot Deal | High ROI | Big Layout",
+    "building": "Al Reem Island",
+    "community": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "type": "Apartment",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 2600,
+    "askingPrice": 3731000,
+    "listingType": "sale",
+    "areaPsf": 1529,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "No Commission | Hot Deal | High ROI | Big Layout",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 153,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "SAAS Heights · 3BR",
+        "date": "2026-12-02",
+        "price": 5350000,
+        "sqft": 3732,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Thoraya · 3BR",
+        "date": "2026-12-02",
+        "price": 5500000,
+        "sqft": 3487,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/duplex-for-sale-abu-dhabi-al-reem-island-180967746.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/duplex-for-sale-abu-dhabi-al-reem-island-180967746.html"
+    }
+  },
+  {
+    "id": "pf-180964621",
+    "title": "Great Value Property/Investment Opportunity",
+    "building": "Hydra Avenue Towers",
+    "community": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "type": "Apartment",
+    "beds": 0,
+    "baths": 1,
+    "sqft": 556,
+    "askingPrice": 900000,
+    "listingType": "sale",
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Great Value Property/Investment Opportunity",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 24,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Hydra Avenue Towers · Studio",
+        "date": "2026-12-02",
+        "price": 789000,
+        "sqft": 570,
+        "beds": 0
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-city-of-lights-hydra-avenue-towers-180964621.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-city-of-lights-hydra-avenue-towers-180964621.html"
+    },
+    "areaPsf": 2051
+  },
+  {
+    "id": "pf-180964424",
+    "title": "Rent Refund | Modern Layout | Ideal Location",
+    "building": "The Gate Tower 3",
+    "community": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "type": "Apartment",
+    "beds": 1,
+    "baths": 2,
+    "sqft": 693,
+    "askingPrice": 1300000,
+    "listingType": "sale",
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Rent Refund | Modern Layout | Ideal Location",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 270,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Beach Towers · 1BR",
+        "date": "2026-12-02",
+        "price": 1599000,
+        "sqft": 850,
+        "beds": 1
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-shams-abu-dhabi-the-gate-tower-3-180964424.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-shams-abu-dhabi-the-gate-tower-3-180964424.html"
+    },
+    "areaPsf": 1721
+  },
+  {
+    "id": "pf-180964232",
+    "title": "Canal View | Corner 4BR+Balcony | Motivated Seller",
+    "building": "Vista 3",
+    "community": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "type": "Apartment",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 1787,
+    "askingPrice": 2500999,
+    "listingType": "sale",
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [
+      "motivated seller"
+    ],
+    "description": "Canal View | Corner 4BR+Balcony | Motivated Seller",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 242,
+    "comps": [],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-vista-3-180964232.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-vista-3-180964232.html"
+    },
+    "areaPsf": 1458
+  },
+  {
+    "id": "pf-180963999",
+    "title": "Big Layout | Prime Location | City View",
+    "building": "The Wave",
+    "community": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 3,
+    "sqft": 1281,
+    "askingPrice": 1850000,
+    "listingType": "sale",
+    "areaPsf": 1652,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Big Layout | Prime Location | City View",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 4,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Sun Tower · 2BR",
+        "date": "2026-12-02",
+        "price": 2200000,
+        "sqft": 1242,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Sun Tower · 2BR",
+        "date": "2026-12-02",
+        "price": 2179999,
+        "sqft": 1327,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "MAG 5 · 2BR",
+        "date": "2026-12-02",
+        "price": 2700000,
+        "sqft": 1722,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-najmat-abu-dhabi-the-wave-180963999.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-najmat-abu-dhabi-the-wave-180963999.html"
+    }
+  },
+  {
+    "id": "pf-180963868",
+    "title": "Mangrove View | Biggest 2BR | Vacant Soon",
+    "building": "Sun Tower",
+    "community": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1327,
+    "askingPrice": 2179999,
+    "listingType": "sale",
+    "areaPsf": 1652,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Mangrove View | Biggest 2BR | Vacant Soon",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 151,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Sun Tower · 2BR",
+        "date": "2026-12-02",
+        "price": 2200000,
+        "sqft": 1242,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "The Wave · 2BR",
+        "date": "2026-12-02",
+        "price": 1850000,
+        "sqft": 1281,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "MAG 5 · 2BR",
+        "date": "2026-12-02",
+        "price": 2700000,
+        "sqft": 1722,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-shams-abu-dhabi-sun-tower-180963868.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-shams-abu-dhabi-sun-tower-180963868.html"
+    }
+  },
+  {
+    "id": "pf-180963755",
+    "title": "VACANT and Spacious Unit with Marina Views",
+    "building": "MAG 5",
+    "community": "Al Reem Island",
+    "emirate": "Abu Dhabi",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 3,
+    "sqft": 1722,
+    "askingPrice": 2700000,
+    "listingType": "sale",
+    "areaPsf": 1652,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "VACANT and Spacious Unit with Marina Views",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 298,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Sun Tower · 2BR",
+        "date": "2026-12-02",
+        "price": 2200000,
+        "sqft": 1242,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "The Wave · 2BR",
+        "date": "2026-12-02",
+        "price": 1850000,
+        "sqft": 1281,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Sun Tower · 2BR",
+        "date": "2026-12-02",
+        "price": 2179999,
+        "sqft": 1327,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-marina-square-mag-5-180963755.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-abu-dhabi-al-reem-island-marina-square-mag-5-180963755.html"
+    }
+  },
+  {
+    "id": "pf-181451865",
+    "title": "Prime Freehold | Modern Home | Nature-Inspired",
+    "building": "Azalea",
+    "community": "Tilal City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 5,
+    "baths": 6,
+    "sqft": 4495,
+    "askingPrice": 3020000,
+    "listingType": "sale",
+    "buildingPsf": 631,
+    "areaPsf": 940,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Prime Freehold | Modern Home | Nature-Inspired",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 230,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 5BR",
+        "date": "2026-12-02",
+        "price": 2990000,
+        "sqft": 4490,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 4BR",
+        "date": "2026-12-02",
+        "price": 2210000,
+        "sqft": 3713,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 4BR",
+        "date": "2026-12-02",
+        "price": 1830000,
+        "sqft": 3704,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-azalea-181451865.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-azalea-181451865.html"
+    }
+  },
+  {
+    "id": "pf-181451864",
+    "title": "Prime Location | Smart Design | Exclusive Home",
+    "building": "Azalea",
+    "community": "Tilal City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 5,
+    "baths": 6,
+    "sqft": 4490,
+    "askingPrice": 2990000,
+    "listingType": "sale",
+    "buildingPsf": 631,
+    "areaPsf": 940,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Prime Location | Smart Design | Exclusive Home",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 230,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 5BR",
+        "date": "2026-12-02",
+        "price": 3020000,
+        "sqft": 4495,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 4BR",
+        "date": "2026-12-02",
+        "price": 2210000,
+        "sqft": 3713,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 4BR",
+        "date": "2026-12-02",
+        "price": 1830000,
+        "sqft": 3704,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-azalea-181451864.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-azalea-181451864.html"
+    }
+  },
+  {
+    "id": "pf-181451078",
+    "title": "Smart Home | Scenic Forest Views | Premium Living",
+    "building": "Azalea",
+    "community": "Tilal City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 4,
+    "baths": 5,
+    "sqft": 3713,
+    "askingPrice": 2210000,
+    "listingType": "sale",
+    "buildingPsf": 631,
+    "areaPsf": 940,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Smart Home | Scenic Forest Views | Premium Living",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 230,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 5BR",
+        "date": "2026-12-02",
+        "price": 3020000,
+        "sqft": 4495,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 5BR",
+        "date": "2026-12-02",
+        "price": 2990000,
+        "sqft": 4490,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 4BR",
+        "date": "2026-12-02",
+        "price": 1830000,
+        "sqft": 3704,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-azalea-181451078.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-azalea-181451078.html"
+    }
+  },
+  {
+    "id": "pf-181451063",
+    "title": "Exclusive Home | Scenic Views | Modern Comfort",
+    "building": "Azalea",
+    "community": "Tilal City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 4,
+    "baths": 5,
+    "sqft": 3704,
+    "askingPrice": 1830000,
+    "listingType": "sale",
+    "buildingPsf": 631,
+    "areaPsf": 940,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Exclusive Home | Scenic Views | Modern Comfort",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 230,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 5BR",
+        "date": "2026-12-02",
+        "price": 3020000,
+        "sqft": 4495,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 5BR",
+        "date": "2026-12-02",
+        "price": 2990000,
+        "sqft": 4490,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 4BR",
+        "date": "2026-12-02",
+        "price": 2210000,
+        "sqft": 3713,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-azalea-181451063.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-azalea-181451063.html"
+    }
+  },
+  {
+    "id": "pf-181450660",
+    "title": "Nature-Inspired Design | Contemporary Luxury Home",
+    "building": "Azalea",
+    "community": "Tilal City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 2511,
+    "askingPrice": 1710000,
+    "listingType": "sale",
+    "areaPsf": 941,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Nature-Inspired Design | Contemporary Luxury Home",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 230,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 3BR",
+        "date": "2026-12-02",
+        "price": 1690000,
+        "sqft": 2509,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Saro · 3BR",
+        "date": "2026-12-02",
+        "price": 1700000,
+        "sqft": 2510,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-azalea-181450660.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-azalea-181450660.html"
+    }
+  },
+  {
+    "id": "pf-181450119",
+    "title": "Forest Views | Premium Community | Elegant Home",
+    "building": "Azalea",
+    "community": "Tilal City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 2509,
+    "askingPrice": 1690000,
+    "listingType": "sale",
+    "areaPsf": 941,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Forest Views | Premium Community | Elegant Home",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 230,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 3BR",
+        "date": "2026-12-02",
+        "price": 1710000,
+        "sqft": 2511,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Saro · 3BR",
+        "date": "2026-12-02",
+        "price": 1700000,
+        "sqft": 2510,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-azalea-181450119.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-azalea-181450119.html"
+    }
+  },
+  {
+    "id": "pf-181448772",
+    "title": "Prime Location | Exclusive Luxury | Modern Home",
+    "building": "Saro",
+    "community": "Tilal City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 5,
+    "baths": 6,
+    "sqft": 4495,
+    "askingPrice": 3200000,
+    "listingType": "sale",
+    "buildingPsf": 622,
+    "areaPsf": 940,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Prime Location | Exclusive Luxury | Modern Home",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 45,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 5BR",
+        "date": "2026-12-02",
+        "price": 3020000,
+        "sqft": 4495,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 5BR",
+        "date": "2026-12-02",
+        "price": 2990000,
+        "sqft": 4490,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 4BR",
+        "date": "2026-12-02",
+        "price": 2210000,
+        "sqft": 3713,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-saro-181448772.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-saro-181448772.html"
+    }
+  },
+  {
+    "id": "pf-181448769",
+    "title": "Exclusive Smart Home | Premium Forest Views",
+    "building": "Saro",
+    "community": "Tilal City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 5,
+    "baths": 6,
+    "sqft": 4487,
+    "askingPrice": 2790000,
+    "listingType": "sale",
+    "buildingPsf": 622,
+    "areaPsf": 940,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Exclusive Smart Home | Premium Forest Views",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 45,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 5BR",
+        "date": "2026-12-02",
+        "price": 3020000,
+        "sqft": 4495,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 5BR",
+        "date": "2026-12-02",
+        "price": 2990000,
+        "sqft": 4490,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 4BR",
+        "date": "2026-12-02",
+        "price": 2210000,
+        "sqft": 3713,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-saro-181448769.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-saro-181448769.html"
+    }
+  },
+  {
+    "id": "pf-181448523",
+    "title": "Forest Living | Premium 4BR Home | Gated Community",
+    "building": "Saro",
+    "community": "Tilal City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 4,
+    "baths": 5,
+    "sqft": 3713,
+    "askingPrice": 2220000,
+    "listingType": "sale",
+    "buildingPsf": 622,
+    "areaPsf": 940,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Forest Living | Premium 4BR Home | Gated Community",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 45,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 5BR",
+        "date": "2026-12-02",
+        "price": 3020000,
+        "sqft": 4495,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 5BR",
+        "date": "2026-12-02",
+        "price": 2990000,
+        "sqft": 4490,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 4BR",
+        "date": "2026-12-02",
+        "price": 2210000,
+        "sqft": 3713,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-saro-181448523.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-saro-181448523.html"
+    }
+  },
+  {
+    "id": "pf-181447564",
+    "title": "Smart Home | Prime Location | Spacious 3BR Living",
+    "building": "Saro",
+    "community": "Tilal City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 2510,
+    "askingPrice": 1700000,
+    "listingType": "sale",
+    "areaPsf": 941,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Smart Home | Prime Location | Spacious 3BR Living",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 45,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 3BR",
+        "date": "2026-12-02",
+        "price": 1710000,
+        "sqft": 2511,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 3BR",
+        "date": "2026-12-02",
+        "price": 1690000,
+        "sqft": 2509,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-saro-181447564.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-masaar-saro-181447564.html"
+    }
+  },
+  {
+    "id": "pf-181040389",
+    "title": "LAST 2BR UNIT | DISTRESS DEAL | READY | 20/80",
+    "building": "Azalea",
+    "community": "Tilal City",
+    "emirate": "Sharjah",
+    "type": "Townhouse",
+    "beds": 2,
+    "baths": 3,
+    "sqft": 1547,
+    "askingPrice": 1649888,
+    "listingType": "sale",
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [
+      "distress"
+    ],
+    "description": "LAST 2BR UNIT | DISTRESS DEAL | READY | 20/80",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 230,
+    "comps": [],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-tilal-city-masaar-azalea-181040389.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-tilal-city-masaar-azalea-181040389.html"
+    },
+    "areaPsf": 934
+  },
+  {
+    "id": "pf-181031439",
+    "title": "4BR Villa with dual road access | 2.8 million",
+    "building": "Naseem Villas",
+    "community": "Tilal City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 4,
+    "baths": 6,
+    "sqft": 3100,
+    "askingPrice": 2800000,
+    "listingType": "sale",
+    "areaPsf": 940,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "4BR Villa with dual road access | 2.8 million",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 172,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 5BR",
+        "date": "2026-12-02",
+        "price": 3020000,
+        "sqft": 4495,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 5BR",
+        "date": "2026-12-02",
+        "price": 2990000,
+        "sqft": 4490,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Azalea · 4BR",
+        "date": "2026-12-02",
+        "price": 2210000,
+        "sqft": 3713,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-tilal-city-c-naseem-villas-181031439.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-tilal-city-tilal-city-c-naseem-villas-181031439.html"
+    }
+  },
+  {
+    "id": "pf-180825855",
+    "title": "Prime Location | Exclusive Home |Best Price Resale",
+    "building": "Al Rahmaniya",
+    "community": "Al Rahmaniya",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 5,
+    "baths": 6,
+    "sqft": 4490,
+    "askingPrice": 2500000,
+    "listingType": "sale",
+    "buildingPsf": 539,
+    "areaPsf": 788,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Prime Location | Exclusive Home |Best Price Resale",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 47,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 2480000,
+        "sqft": 4487,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 1990000,
+        "sqft": 4480,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 4BR",
+        "date": "2026-12-02",
+        "price": 2000000,
+        "sqft": 3714,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180825855.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180825855.html"
+    }
+  },
+  {
+    "id": "pf-180793997",
+    "title": "Premium Living | Freehold Home | Best Price Resale",
+    "building": "Al Rahmaniya",
+    "community": "Al Rahmaniya",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 5,
+    "baths": 6,
+    "sqft": 4487,
+    "askingPrice": 2480000,
+    "listingType": "sale",
+    "buildingPsf": 539,
+    "areaPsf": 788,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Premium Living | Freehold Home | Best Price Resale",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 47,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 2500000,
+        "sqft": 4490,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 1990000,
+        "sqft": 4480,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 4BR",
+        "date": "2026-12-02",
+        "price": 2000000,
+        "sqft": 3714,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180793997.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180793997.html"
+    }
+  },
+  {
+    "id": "pf-180930838",
+    "title": "Spacious Home | Prime Address | Best Price Resale",
+    "building": "Al Rahmaniya",
+    "community": "Al Rahmaniya",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 5,
+    "baths": 6,
+    "sqft": 4480,
+    "askingPrice": 1990000,
+    "listingType": "sale",
+    "buildingPsf": 539,
+    "areaPsf": 788,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Spacious Home | Prime Address | Best Price Resale",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 47,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 2500000,
+        "sqft": 4490,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 2480000,
+        "sqft": 4487,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 4BR",
+        "date": "2026-12-02",
+        "price": 2000000,
+        "sqft": 3714,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180930838.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180930838.html"
+    }
+  },
+  {
+    "id": "pf-180873536",
+    "title": "Ready to Move | Luxury Home | Best Price Resale",
+    "building": "Al Rahmaniya",
+    "community": "Al Rahmaniya",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 4,
+    "baths": 5,
+    "sqft": 3714,
+    "askingPrice": 2000000,
+    "listingType": "sale",
+    "buildingPsf": 539,
+    "areaPsf": 788,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Ready to Move | Luxury Home | Best Price Resale",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 47,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 2500000,
+        "sqft": 4490,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 2480000,
+        "sqft": 4487,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 1990000,
+        "sqft": 4480,
+        "beds": 5
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180873536.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180873536.html"
+    }
+  },
+  {
+    "id": "pf-180930831",
+    "title": "Exclusive Living | Prime Area | Best Price Resale",
+    "building": "Al Rahmaniya",
+    "community": "Al Rahmaniya",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 4,
+    "baths": 5,
+    "sqft": 3711,
+    "askingPrice": 1900000,
+    "listingType": "sale",
+    "buildingPsf": 539,
+    "areaPsf": 788,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Exclusive Living | Prime Area | Best Price Resale",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 47,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 2500000,
+        "sqft": 4490,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 2480000,
+        "sqft": 4487,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 1990000,
+        "sqft": 4480,
+        "beds": 5
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180930831.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180930831.html"
+    }
+  },
+  {
+    "id": "pf-180930818",
+    "title": "Brand New Home | Prime Location |Best Price Resale",
+    "building": "Al Rahmaniya",
+    "community": "Al Rahmaniya",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 4,
+    "baths": 5,
+    "sqft": 3705,
+    "askingPrice": 1710000,
+    "listingType": "sale",
+    "buildingPsf": 539,
+    "areaPsf": 788,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Brand New Home | Prime Location |Best Price Resale",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 47,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 2500000,
+        "sqft": 4490,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 2480000,
+        "sqft": 4487,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 1990000,
+        "sqft": 4480,
+        "beds": 5
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180930818.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180930818.html"
+    }
+  },
+  {
+    "id": "pf-180774867",
+    "title": "Freehold Home | Luxury Living | Best Price Resale",
+    "building": "Al Rahmaniya",
+    "community": "Al Rahmaniya",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 2515,
+    "askingPrice": 1620000,
+    "listingType": "sale",
+    "buildingPsf": 629,
+    "areaPsf": 740,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Freehold Home | Luxury Living | Best Price Resale",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 47,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 3BR",
+        "date": "2026-12-02",
+        "price": 1580000,
+        "sqft": 2512,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 3BR",
+        "date": "2026-12-02",
+        "price": 1400000,
+        "sqft": 2510,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180774867.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180774867.html"
+    }
+  },
+  {
+    "id": "pf-180930810",
+    "title": "Distress Deal | Prime Location |Luxury Home Resale",
+    "building": "Al Rahmaniya",
+    "community": "Al Rahmaniya",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 2512,
+    "askingPrice": 1580000,
+    "listingType": "sale",
+    "buildingPsf": 629,
+    "areaPsf": 740,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [
+      "distress"
+    ],
+    "description": "Distress Deal | Prime Location |Luxury Home Resale",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 47,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 3BR",
+        "date": "2026-12-02",
+        "price": 1620000,
+        "sqft": 2515,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 3BR",
+        "date": "2026-12-02",
+        "price": 1400000,
+        "sqft": 2510,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180930810.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180930810.html"
+    }
+  },
+  {
+    "id": "pf-180930873",
+    "title": "Luxury Living | Prime Address | Best Price Resale",
+    "building": "Al Rahmaniya",
+    "community": "Al Rahmaniya",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 2510,
+    "askingPrice": 1400000,
+    "listingType": "sale",
+    "buildingPsf": 629,
+    "areaPsf": 740,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Luxury Living | Prime Address | Best Price Resale",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 47,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 3BR",
+        "date": "2026-12-02",
+        "price": 1620000,
+        "sqft": 2515,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 3BR",
+        "date": "2026-12-02",
+        "price": 1580000,
+        "sqft": 2512,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180930873.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180930873.html"
+    }
+  },
+  {
+    "id": "pf-180479091",
+    "title": "Smart Investment | Future Growth Opportunity",
+    "building": "Al Rahmaniya",
+    "community": "Al Rahmaniya",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 5,
+    "baths": 6,
+    "sqft": 4522,
+    "askingPrice": 2520000,
+    "listingType": "sale",
+    "buildingPsf": 539,
+    "areaPsf": 788,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Smart Investment | Future Growth Opportunity",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 47,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 2500000,
+        "sqft": 4490,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 2480000,
+        "sqft": 4487,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 1990000,
+        "sqft": 4480,
+        "beds": 5
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180479091.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180479091.html"
+    }
+  },
+  {
+    "id": "pf-180479094",
+    "title": "Modern Elegance | Prime Sharjah Spot",
+    "building": "Al Rahmaniya",
+    "community": "Al Rahmaniya",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 5,
+    "baths": 6,
+    "sqft": 4516,
+    "askingPrice": 2500000,
+    "listingType": "sale",
+    "buildingPsf": 539,
+    "areaPsf": 788,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Modern Elegance | Prime Sharjah Spot",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 47,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 2500000,
+        "sqft": 4490,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 2480000,
+        "sqft": 4487,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 1990000,
+        "sqft": 4480,
+        "beds": 5
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180479094.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180479094.html"
+    }
+  },
+  {
+    "id": "pf-180479093",
+    "title": "Elegant Villas | Prestigious Address",
+    "building": "Al Rahmaniya",
+    "community": "Al Rahmaniya",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 5,
+    "baths": 6,
+    "sqft": 4513,
+    "askingPrice": 2415000,
+    "listingType": "sale",
+    "buildingPsf": 539,
+    "areaPsf": 788,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Elegant Villas | Prestigious Address",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 47,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 2500000,
+        "sqft": 4490,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 2480000,
+        "sqft": 4487,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Rahmaniya · 5BR",
+        "date": "2026-12-02",
+        "price": 1990000,
+        "sqft": 4480,
+        "beds": 5
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180479093.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-rahmaniya-180479093.html"
+    }
+  },
+  {
+    "id": "pf-181446342",
+    "title": "Exclusive 3BR Apartment | Lagoon Views | Al Qasba",
+    "building": "Al Qasba",
+    "community": "Al Khan",
+    "emirate": "Sharjah",
+    "type": "Apartment",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 1562,
+    "askingPrice": 1150000,
+    "listingType": "sale",
+    "buildingPsf": 635,
+    "areaPsf": 872,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Exclusive 3BR Apartment | Lagoon Views | Al Qasba",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 333,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 3BR",
+        "date": "2026-12-02",
+        "price": 990000,
+        "sqft": 1558,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 3BR",
+        "date": "2026-12-02",
+        "price": 695000,
+        "sqft": 1550,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Sharjah Terraces · 3BR",
+        "date": "2026-12-02",
+        "price": 2550000,
+        "sqft": 3865,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-qasba-181446342.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-qasba-181446342.html"
+    }
+  },
+  {
+    "id": "pf-181446967",
+    "title": "Spacious 3BR Home | Stunning Sea Views | Al Qasba",
+    "building": "Al Qasba",
+    "community": "Al Khan",
+    "emirate": "Sharjah",
+    "type": "Apartment",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 1558,
+    "askingPrice": 990000,
+    "listingType": "sale",
+    "buildingPsf": 635,
+    "areaPsf": 872,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Spacious 3BR Home | Stunning Sea Views | Al Qasba",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 333,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 3BR",
+        "date": "2026-12-02",
+        "price": 1150000,
+        "sqft": 1562,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 3BR",
+        "date": "2026-12-02",
+        "price": 695000,
+        "sqft": 1550,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Sharjah Terraces · 3BR",
+        "date": "2026-12-02",
+        "price": 2550000,
+        "sqft": 3865,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-qasba-181446967.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-qasba-181446967.html"
+    }
+  },
+  {
+    "id": "pf-181446774",
+    "title": "Luxury 3BR Apartment | Sea View Living | Al Qasba",
+    "building": "Al Qasba",
+    "community": "Al Khan",
+    "emirate": "Sharjah",
+    "type": "Apartment",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 1550,
+    "askingPrice": 695000,
+    "listingType": "sale",
+    "buildingPsf": 635,
+    "areaPsf": 872,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Luxury 3BR Apartment | Sea View Living | Al Qasba",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 333,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 3BR",
+        "date": "2026-12-02",
+        "price": 1150000,
+        "sqft": 1562,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 3BR",
+        "date": "2026-12-02",
+        "price": 990000,
+        "sqft": 1558,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Sharjah Terraces · 3BR",
+        "date": "2026-12-02",
+        "price": 2550000,
+        "sqft": 3865,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-qasba-181446774.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-qasba-181446774.html"
+    }
+  },
+  {
+    "id": "pf-181441683",
+    "title": "Luxury 2BR Home | Spacious Family Home | Al Qasba",
+    "building": "Al Qasba",
+    "community": "Al Khan",
+    "emirate": "Sharjah",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 3,
+    "sqft": 1112,
+    "askingPrice": 830000,
+    "listingType": "sale",
+    "buildingPsf": 725,
+    "areaPsf": 834,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Luxury 2BR Home | Spacious Family Home | Al Qasba",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 333,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 2BR",
+        "date": "2026-12-02",
+        "price": 805000,
+        "sqft": 1110,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 2BR",
+        "date": "2026-12-02",
+        "price": 700000,
+        "sqft": 1106,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Beach Tower 2 · 2BR",
+        "date": "2026-12-02",
+        "price": 790000,
+        "sqft": 1245,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-qasba-181441683.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-qasba-181441683.html"
+    }
+  },
+  {
+    "id": "pf-181443097",
+    "title": "Premium 2BR Apartment | Prime Location | Al Qasba",
+    "building": "Al Qasba",
+    "community": "Al Khan",
+    "emirate": "Sharjah",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 3,
+    "sqft": 1110,
+    "askingPrice": 805000,
+    "listingType": "sale",
+    "buildingPsf": 725,
+    "areaPsf": 834,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Premium 2BR Apartment | Prime Location | Al Qasba",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 333,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 2BR",
+        "date": "2026-12-02",
+        "price": 830000,
+        "sqft": 1112,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 2BR",
+        "date": "2026-12-02",
+        "price": 700000,
+        "sqft": 1106,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Beach Tower 2 · 2BR",
+        "date": "2026-12-02",
+        "price": 790000,
+        "sqft": 1245,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-qasba-181443097.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-qasba-181443097.html"
+    }
+  },
+  {
+    "id": "pf-181444848",
+    "title": "Prime 2BR Apartment | Waterfront Views | Al Qasba",
+    "building": "Al Qasba",
+    "community": "Al Khan",
+    "emirate": "Sharjah",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 3,
+    "sqft": 1106,
+    "askingPrice": 700000,
+    "listingType": "sale",
+    "buildingPsf": 725,
+    "areaPsf": 834,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Prime 2BR Apartment | Waterfront Views | Al Qasba",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 333,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 2BR",
+        "date": "2026-12-02",
+        "price": 830000,
+        "sqft": 1112,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 2BR",
+        "date": "2026-12-02",
+        "price": 805000,
+        "sqft": 1110,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Beach Tower 2 · 2BR",
+        "date": "2026-12-02",
+        "price": 790000,
+        "sqft": 1245,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-qasba-181444848.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-qasba-181444848.html"
+    }
+  },
+  {
+    "id": "pf-181008064",
+    "title": "1 BR Apartment in Al Khan with Water View",
+    "building": "Beach Tower 1",
+    "community": "Al Khan",
+    "emirate": "Sharjah",
+    "type": "Apartment",
+    "beds": 1,
+    "baths": 2,
+    "sqft": 818,
+    "askingPrice": 585000,
+    "listingType": "sale",
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "1 BR Apartment in Al Khan with Water View",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 29,
+    "comps": [],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-khan-lagoon-beach-tower-1-181008064.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-khan-lagoon-beach-tower-1-181008064.html"
+    },
+    "areaPsf": 973
+  },
+  {
+    "id": "pf-181008084",
+    "title": "2 BR Apartment with Water View in Al Khan",
+    "building": "Beach Tower 2",
+    "community": "Al Khan",
+    "emirate": "Sharjah",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1245,
+    "askingPrice": 790000,
+    "listingType": "sale",
+    "areaPsf": 834,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "2 BR Apartment with Water View in Al Khan",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 30,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 2BR",
+        "date": "2026-12-02",
+        "price": 830000,
+        "sqft": 1112,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 2BR",
+        "date": "2026-12-02",
+        "price": 805000,
+        "sqft": 1110,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 2BR",
+        "date": "2026-12-02",
+        "price": 700000,
+        "sqft": 1106,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-khan-lagoon-beach-tower-2-181008084.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-khan-lagoon-beach-tower-2-181008084.html"
+    }
+  },
+  {
+    "id": "pf-180982508",
+    "title": "DISTRESS DEAL 3-BR+MAID || FREEHOLD || 2 PARKING",
+    "building": "Sharjah Terraces",
+    "community": "Al Khan",
+    "emirate": "Sharjah",
+    "type": "Apartment",
+    "beds": 3,
+    "baths": 5,
+    "sqft": 3865,
+    "askingPrice": 2550000,
+    "listingType": "sale",
+    "areaPsf": 872,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [
+      "distress"
+    ],
+    "description": "DISTRESS DEAL 3-BR+MAID || FREEHOLD || 2 PARKING",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 122,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 3BR",
+        "date": "2026-12-02",
+        "price": 1150000,
+        "sqft": 1562,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 3BR",
+        "date": "2026-12-02",
+        "price": 990000,
+        "sqft": 1558,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 3BR",
+        "date": "2026-12-02",
+        "price": 695000,
+        "sqft": 1550,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-khan-lagoon-sharjah-terraces-180982508.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-khan-lagoon-sharjah-terraces-180982508.html"
+    }
+  },
+  {
+    "id": "pf-180977890",
+    "title": "VIP 3BHK, 2 Parking Spaces, Gym, Pool, Maid 3 Balc",
+    "building": "Azure Beach Residence",
+    "community": "Al Khan",
+    "emirate": "Sharjah",
+    "type": "Apartment",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 1600,
+    "askingPrice": 1500000,
+    "listingType": "sale",
+    "areaPsf": 872,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "VIP 3BHK, 2 Parking Spaces, Gym, Pool, Maid 3 Balc",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 164,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 3BR",
+        "date": "2026-12-02",
+        "price": 1150000,
+        "sqft": 1562,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 3BR",
+        "date": "2026-12-02",
+        "price": 990000,
+        "sqft": 1558,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 3BR",
+        "date": "2026-12-02",
+        "price": 695000,
+        "sqft": 1550,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-azure-beach-residence-180977890.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-azure-beach-residence-180977890.html"
+    }
+  },
+  {
+    "id": "pf-180977618",
+    "title": "Three-bedroom apartment for sale in Al Khan",
+    "building": "Al Khan Corniche",
+    "community": "Al Khan",
+    "emirate": "Sharjah",
+    "type": "Apartment",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 2300,
+    "askingPrice": 1050000,
+    "listingType": "sale",
+    "areaPsf": 872,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Three-bedroom apartment for sale in Al Khan",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 354,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 3BR",
+        "date": "2026-12-02",
+        "price": 1150000,
+        "sqft": 1562,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 3BR",
+        "date": "2026-12-02",
+        "price": 990000,
+        "sqft": 1558,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 3BR",
+        "date": "2026-12-02",
+        "price": 695000,
+        "sqft": 1550,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-khan-corniche-180977618.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-khan-corniche-180977618.html"
+    }
+  },
+  {
+    "id": "pf-180976975",
+    "title": "2 BR |Free Hold | Sea View | Furnished",
+    "building": "Al Ghaf Tower",
+    "community": "Al Khan",
+    "emirate": "Sharjah",
+    "type": "Apartment",
+    "beds": 2,
+    "baths": 3,
+    "sqft": 1475,
+    "askingPrice": 987000,
+    "listingType": "sale",
+    "areaPsf": 834,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "2 BR |Free Hold | Sea View | Furnished",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 60,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 2BR",
+        "date": "2026-12-02",
+        "price": 830000,
+        "sqft": 1112,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 2BR",
+        "date": "2026-12-02",
+        "price": 805000,
+        "sqft": 1110,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Al Qasba · 2BR",
+        "date": "2026-12-02",
+        "price": 700000,
+        "sqft": 1106,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-ghaf-tower-180976975.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/apartment-for-sale-sharjah-al-khan-al-ghaf-tower-180976975.html"
+    }
+  },
+  {
+    "id": "pf-180957200",
+    "title": "Spacious 2BR Townhouse + Maid| No Service Charges",
+    "building": "Nasma Residence",
+    "community": "Al Tai",
+    "emirate": "Sharjah",
+    "type": "Townhouse",
+    "beds": 2,
+    "baths": 4,
+    "sqft": 1460,
+    "askingPrice": 1399999,
+    "listingType": "sale",
+    "buildingPsf": 886,
+    "areaPsf": 696,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Spacious 2BR Townhouse + Maid| No Service Charges",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 2,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 2BR",
+        "date": "2026-12-02",
+        "price": 1400000,
+        "sqft": 1469,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 2BR",
+        "date": "2026-12-02",
+        "price": 1250000,
+        "sqft": 1500,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 2BR",
+        "date": "2026-12-02",
+        "price": 1550000,
+        "sqft": 1750,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-tai-nasma-residence-180957200.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-tai-nasma-residence-180957200.html"
+    }
+  },
+  {
+    "id": "pf-180956891",
+    "title": "2BR Townhouse for Sale in Nasma Residences, Al Ta",
+    "building": "Nasma Residence",
+    "community": "Al Tai",
+    "emirate": "Sharjah",
+    "type": "Townhouse",
+    "beds": 2,
+    "baths": 4,
+    "sqft": 1469,
+    "askingPrice": 1400000,
+    "listingType": "sale",
+    "buildingPsf": 886,
+    "areaPsf": 696,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "2BR Townhouse for Sale in Nasma Residences, Al Ta",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 2,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 2BR",
+        "date": "2026-12-02",
+        "price": 1399999,
+        "sqft": 1460,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 2BR",
+        "date": "2026-12-02",
+        "price": 1250000,
+        "sqft": 1500,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 2BR",
+        "date": "2026-12-02",
+        "price": 1550000,
+        "sqft": 1750,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-tai-nasma-residence-180956891.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-tai-nasma-residence-180956891.html"
+    }
+  },
+  {
+    "id": "pf-180051472",
+    "title": "DISTRESS DEAL | FULLY UPGRADED CORNER TOWNHOUSE",
+    "building": "Nasma Residence",
+    "community": "Al Tai",
+    "emirate": "Sharjah",
+    "type": "Townhouse",
+    "beds": 4,
+    "baths": 6,
+    "sqft": 2184,
+    "askingPrice": 2100000,
+    "listingType": "sale",
+    "buildingPsf": 821,
+    "areaPsf": 515,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [
+      "distress"
+    ],
+    "description": "DISTRESS DEAL | FULLY UPGRADED CORNER TOWNHOUSE",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 2,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 4BR",
+        "date": "2026-12-02",
+        "price": 2490000,
+        "sqft": 2998,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 4BR",
+        "date": "2026-12-02",
+        "price": 1790000,
+        "sqft": 2990,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 5BR",
+        "date": "2026-12-02",
+        "price": 3510000,
+        "sqft": 4495,
+        "beds": 5
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-tai-nasma-residence-180051472.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-tai-nasma-residence-180051472.html"
+    }
+  },
+  {
+    "id": "pf-179635580",
+    "title": "Middle Townhouse | Great Price | Investment Deal",
+    "building": "Nasma Residence",
+    "community": "Al Tai",
+    "emirate": "Sharjah",
+    "type": "Townhouse",
+    "beds": 2,
+    "baths": 3,
+    "sqft": 1500,
+    "askingPrice": 1250000,
+    "listingType": "sale",
+    "buildingPsf": 886,
+    "areaPsf": 696,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Middle Townhouse | Great Price | Investment Deal",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 2,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 2BR",
+        "date": "2026-12-02",
+        "price": 1399999,
+        "sqft": 1460,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 2BR",
+        "date": "2026-12-02",
+        "price": 1400000,
+        "sqft": 1469,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 2BR",
+        "date": "2026-12-02",
+        "price": 1550000,
+        "sqft": 1750,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-tai-nasma-residence-179635580.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-tai-nasma-residence-179635580.html"
+    }
+  },
+  {
+    "id": "pf-179624251",
+    "title": "Luxurious 2bhk Townhouse Available For Sale 1.55k",
+    "building": "Nasma Residence",
+    "community": "Al Tai",
+    "emirate": "Sharjah",
+    "type": "Townhouse",
+    "beds": 2,
+    "baths": 4,
+    "sqft": 1750,
+    "askingPrice": 1550000,
+    "listingType": "sale",
+    "buildingPsf": 886,
+    "areaPsf": 696,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Luxurious 2bhk Townhouse Available For Sale 1.55k",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 2,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 2BR",
+        "date": "2026-12-02",
+        "price": 1399999,
+        "sqft": 1460,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 2BR",
+        "date": "2026-12-02",
+        "price": 1400000,
+        "sqft": 1469,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 2BR",
+        "date": "2026-12-02",
+        "price": 1250000,
+        "sqft": 1500,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-tai-nasma-residence-179624251.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-tai-nasma-residence-179624251.html"
+    }
+  },
+  {
+    "id": "pf-179622764",
+    "title": "Elegant 3BR Townhouse with Maid’sroom For sale",
+    "building": "Nasma Residence",
+    "community": "Al Tai",
+    "emirate": "Sharjah",
+    "type": "Townhouse",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 1600,
+    "askingPrice": 1550000,
+    "listingType": "sale",
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Elegant 3BR Townhouse with Maid’sroom For sale",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 2,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 3BR",
+        "date": "2026-12-02",
+        "price": 2100000,
+        "sqft": 2145,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-tai-nasma-residence-179622764.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-tai-nasma-residence-179622764.html"
+    },
+    "areaPsf": 893
+  },
+  {
+    "id": "pf-179613957",
+    "title": "Premium Home | High ROI | Prime Address | Resale",
+    "building": "Nasma Residence",
+    "community": "Al Tai",
+    "emirate": "Sharjah",
+    "type": "Townhouse",
+    "beds": 4,
+    "baths": 5,
+    "sqft": 2998,
+    "askingPrice": 2490000,
+    "listingType": "sale",
+    "buildingPsf": 821,
+    "areaPsf": 515,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Premium Home | High ROI | Prime Address | Resale",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 2,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 4BR",
+        "date": "2026-12-02",
+        "price": 2100000,
+        "sqft": 2184,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 4BR",
+        "date": "2026-12-02",
+        "price": 1790000,
+        "sqft": 2990,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 5BR",
+        "date": "2026-12-02",
+        "price": 3510000,
+        "sqft": 4495,
+        "beds": 5
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-tai-nasma-residence-179613957.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-tai-nasma-residence-179613957.html"
+    }
+  },
+  {
+    "id": "pf-179570722",
+    "title": "Corner Luxury | Freehold Home | Prime Location",
+    "building": "Nasma Residence",
+    "community": "Al Tai",
+    "emirate": "Sharjah",
+    "type": "Townhouse",
+    "beds": 4,
+    "baths": 5,
+    "sqft": 2990,
+    "askingPrice": 1790000,
+    "listingType": "sale",
+    "buildingPsf": 821,
+    "areaPsf": 515,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Corner Luxury | Freehold Home | Prime Location",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 2,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 4BR",
+        "date": "2026-12-02",
+        "price": 2100000,
+        "sqft": 2184,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 4BR",
+        "date": "2026-12-02",
+        "price": 2490000,
+        "sqft": 2998,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 5BR",
+        "date": "2026-12-02",
+        "price": 3510000,
+        "sqft": 4495,
+        "beds": 5
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-tai-nasma-residence-179570722.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-tai-nasma-residence-179570722.html"
+    }
+  },
+  {
+    "id": "pf-179176535",
+    "title": "SUPER DISTRESS PRICE | FULLY CORNER TOWNHOUSE",
+    "building": "Nasma Residence",
+    "community": "Al Tai",
+    "emirate": "Sharjah",
+    "type": "Townhouse",
+    "beds": 2,
+    "baths": 4,
+    "sqft": 2016,
+    "askingPrice": 1420000,
+    "listingType": "sale",
+    "buildingPsf": 886,
+    "areaPsf": 696,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [
+      "distress"
+    ],
+    "description": "SUPER DISTRESS PRICE | FULLY CORNER TOWNHOUSE",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 2,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 2BR",
+        "date": "2026-12-02",
+        "price": 1399999,
+        "sqft": 1460,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 2BR",
+        "date": "2026-12-02",
+        "price": 1400000,
+        "sqft": 1469,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 2BR",
+        "date": "2026-12-02",
+        "price": 1250000,
+        "sqft": 1500,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-tai-nasma-residence-179176535.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-tai-nasma-residence-179176535.html"
+    }
+  },
+  {
+    "id": "pf-179159072",
+    "title": "Exclusive Living | High ROI | Prime Spot | Resale",
+    "building": "Nasma Residence",
+    "community": "Al Tai",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 5,
+    "baths": 6,
+    "sqft": 4495,
+    "askingPrice": 3510000,
+    "listingType": "sale",
+    "buildingPsf": 821,
+    "areaPsf": 515,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Exclusive Living | High ROI | Prime Spot | Resale",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 2,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 4BR",
+        "date": "2026-12-02",
+        "price": 2100000,
+        "sqft": 2184,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 4BR",
+        "date": "2026-12-02",
+        "price": 2490000,
+        "sqft": 2998,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 4BR",
+        "date": "2026-12-02",
+        "price": 1790000,
+        "sqft": 2990,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-tai-nasma-residence-179159072.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-tai-nasma-residence-179159072.html"
+    }
+  },
+  {
+    "id": "pf-179158953",
+    "title": "Brand New Home | Best Value | Luxury Living",
+    "building": "Nasma Residence",
+    "community": "Al Tai",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 4,
+    "baths": 5,
+    "sqft": 2998,
+    "askingPrice": 2460000,
+    "listingType": "sale",
+    "buildingPsf": 821,
+    "areaPsf": 515,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Brand New Home | Best Value | Luxury Living",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 2,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 4BR",
+        "date": "2026-12-02",
+        "price": 2100000,
+        "sqft": 2184,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 4BR",
+        "date": "2026-12-02",
+        "price": 2490000,
+        "sqft": 2998,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 4BR",
+        "date": "2026-12-02",
+        "price": 1790000,
+        "sqft": 2990,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-tai-nasma-residence-179158953.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-tai-nasma-residence-179158953.html"
+    }
+  },
+  {
+    "id": "pf-179158775",
+    "title": "Best Price | Exclusive Home | Prime Address",
+    "building": "Nasma Residence",
+    "community": "Al Tai",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 2145,
+    "askingPrice": 2100000,
+    "listingType": "sale",
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Best Price | Exclusive Home | Prime Address",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 2,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Nasma Residence · 3BR",
+        "date": "2026-12-02",
+        "price": 1550000,
+        "sqft": 1600,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-tai-nasma-residence-179158775.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-tai-nasma-residence-179158775.html"
+    },
+    "areaPsf": 893
+  },
+  {
+    "id": "pf-180936773",
+    "title": "5BR Villa( Big Area 7274 SQ ) _ Ready for Viewing",
+    "building": "Shomous Residential Complex",
+    "community": "Sharjah Garden City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 5,
+    "baths": 7,
+    "sqft": 7274,
+    "askingPrice": 4800000,
+    "listingType": "sale",
+    "buildingPsf": 515,
+    "areaPsf": 724,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "5BR Villa( Big Area 7274 SQ ) _ Ready for Viewing",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 162,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 4BR",
+        "date": "2026-12-02",
+        "price": 3800000,
+        "sqft": 5257,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 5BR",
+        "date": "2026-12-02",
+        "price": 4800000,
+        "sqft": 13000,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 5BR",
+        "date": "2026-12-02",
+        "price": 4800000,
+        "sqft": 13000,
+        "beds": 5
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180936773.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180936773.html"
+    }
+  },
+  {
+    "id": "pf-180935855",
+    "title": "4BR Corner Villa_ Resale _ Cash or Mortgage _Ready",
+    "building": "Shomous Residential Complex",
+    "community": "Sharjah Garden City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 4,
+    "baths": 6,
+    "sqft": 5257,
+    "askingPrice": 3800000,
+    "listingType": "sale",
+    "buildingPsf": 515,
+    "areaPsf": 724,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "4BR Corner Villa_ Resale _ Cash or Mortgage _Ready",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 162,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 5BR",
+        "date": "2026-12-02",
+        "price": 4800000,
+        "sqft": 7274,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 5BR",
+        "date": "2026-12-02",
+        "price": 4800000,
+        "sqft": 13000,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 5BR",
+        "date": "2026-12-02",
+        "price": 4800000,
+        "sqft": 13000,
+        "beds": 5
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180935855.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180935855.html"
+    }
+  },
+  {
+    "id": "pf-180934863",
+    "title": "Luxury 3BR Villa + Maid | Ready to Move | Hot Deal",
+    "building": "Shomous Residential Complex",
+    "community": "Sharjah Garden City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 2499,
+    "askingPrice": 3400000,
+    "listingType": "sale",
+    "buildingPsf": 664,
+    "areaPsf": 757,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Luxury 3BR Villa + Maid | Ready to Move | Hot Deal",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 162,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 2750000,
+        "sqft": 4300,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 3000000,
+        "sqft": 2499,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 2850000,
+        "sqft": 4290,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180934863.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180934863.html"
+    }
+  },
+  {
+    "id": "pf-180934766",
+    "title": "Distress Deal_Resale _(4300 SQ)_Viewing Available",
+    "building": "Shomous Residential Complex",
+    "community": "Sharjah Garden City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 3,
+    "baths": 5,
+    "sqft": 4300,
+    "askingPrice": 2750000,
+    "listingType": "sale",
+    "buildingPsf": 664,
+    "areaPsf": 757,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [
+      "distress"
+    ],
+    "description": "Distress Deal_Resale _(4300 SQ)_Viewing Available",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 162,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 3400000,
+        "sqft": 2499,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 3000000,
+        "sqft": 2499,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 2850000,
+        "sqft": 4290,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180934766.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180934766.html"
+    }
+  },
+  {
+    "id": "pf-180933668",
+    "title": "5 BR Villa with 13,000 Sq. Ft. in garden city",
+    "building": "Shomous Residential Complex",
+    "community": "Sharjah Garden City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 5,
+    "baths": 5,
+    "sqft": 13000,
+    "askingPrice": 4800000,
+    "listingType": "sale",
+    "buildingPsf": 515,
+    "areaPsf": 724,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "5 BR Villa with 13,000 Sq. Ft. in garden city",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 162,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 5BR",
+        "date": "2026-12-02",
+        "price": 4800000,
+        "sqft": 7274,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 4BR",
+        "date": "2026-12-02",
+        "price": 3800000,
+        "sqft": 5257,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 5BR",
+        "date": "2026-12-02",
+        "price": 4800000,
+        "sqft": 13000,
+        "beds": 5
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180933668.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180933668.html"
+    }
+  },
+  {
+    "id": "pf-180933653",
+    "title": "5 BR Villa with 13000 Sqft in Northern Emirates",
+    "building": "Shomous Residential Complex",
+    "community": "Sharjah Garden City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 5,
+    "baths": 5,
+    "sqft": 13000,
+    "askingPrice": 4800000,
+    "listingType": "sale",
+    "buildingPsf": 515,
+    "areaPsf": 724,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "5 BR Villa with 13000 Sqft in Northern Emirates",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 162,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 5BR",
+        "date": "2026-12-02",
+        "price": 4800000,
+        "sqft": 7274,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 4BR",
+        "date": "2026-12-02",
+        "price": 3800000,
+        "sqft": 5257,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 5BR",
+        "date": "2026-12-02",
+        "price": 4800000,
+        "sqft": 13000,
+        "beds": 5
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180933653.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180933653.html"
+    }
+  },
+  {
+    "id": "pf-180524262",
+    "title": "3 Master Bedroom Villa| Great Price| Near Services",
+    "building": "Shomous Residential Complex",
+    "community": "Sharjah Garden City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 2499,
+    "askingPrice": 3000000,
+    "listingType": "sale",
+    "buildingPsf": 664,
+    "areaPsf": 757,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "3 Master Bedroom Villa| Great Price| Near Services",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 162,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 3400000,
+        "sqft": 2499,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 2750000,
+        "sqft": 4300,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 2850000,
+        "sqft": 4290,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180524262.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180524262.html"
+    }
+  },
+  {
+    "id": "pf-180518455",
+    "title": "Luxury Ready villa | Full Privacy | Prime location",
+    "building": "Shomous Residential Complex",
+    "community": "Sharjah Garden City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 3,
+    "baths": 5,
+    "sqft": 4290,
+    "askingPrice": 2850000,
+    "listingType": "sale",
+    "buildingPsf": 664,
+    "areaPsf": 757,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Luxury Ready villa | Full Privacy | Prime location",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 162,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 3400000,
+        "sqft": 2499,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 2750000,
+        "sqft": 4300,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 3000000,
+        "sqft": 2499,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180518455.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180518455.html"
+    }
+  },
+  {
+    "id": "pf-180512008",
+    "title": "Independent 3BR Villa/Corner/Ready/Special Price",
+    "building": "Shomous Residential Complex",
+    "community": "Sharjah Garden City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 3,
+    "baths": 5,
+    "sqft": 4291,
+    "askingPrice": 2800000,
+    "listingType": "sale",
+    "buildingPsf": 664,
+    "areaPsf": 757,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Independent 3BR Villa/Corner/Ready/Special Price",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 162,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 3400000,
+        "sqft": 2499,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 2750000,
+        "sqft": 4300,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 3000000,
+        "sqft": 2499,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180512008.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180512008.html"
+    }
+  },
+  {
+    "id": "pf-180480680",
+    "title": "Two Semi-Detached | Huge Plot | Extension Permit",
+    "building": "Sharjah Garden City",
+    "community": "Sharjah Garden City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 7,
+    "baths": 7,
+    "sqft": 18944,
+    "askingPrice": 10500000,
+    "listingType": "sale",
+    "areaPsf": 724,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Two Semi-Detached | Huge Plot | Extension Permit",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 331,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 5BR",
+        "date": "2026-12-02",
+        "price": 4800000,
+        "sqft": 7274,
+        "beds": 5
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 4BR",
+        "date": "2026-12-02",
+        "price": 3800000,
+        "sqft": 5257,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 5BR",
+        "date": "2026-12-02",
+        "price": 4800000,
+        "sqft": 13000,
+        "beds": 5
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-180480680.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-180480680.html"
+    }
+  },
+  {
+    "id": "pf-180064612",
+    "title": "Luxury Ready villa | Full Privacy| Prime location",
+    "building": "Shomous Residential Complex",
+    "community": "Sharjah Garden City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 3,
+    "baths": 5,
+    "sqft": 4300,
+    "askingPrice": 3000000,
+    "listingType": "sale",
+    "buildingPsf": 664,
+    "areaPsf": 757,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Luxury Ready villa | Full Privacy| Prime location",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 162,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 3400000,
+        "sqft": 2499,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 2750000,
+        "sqft": 4300,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 3000000,
+        "sqft": 2499,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180064612.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180064612.html"
+    }
+  },
+  {
+    "id": "pf-180062107",
+    "title": "ready villa 3br |corner |single row |cash/bank",
+    "building": "Shomous Residential Complex",
+    "community": "Sharjah Garden City",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 3,
+    "baths": 5,
+    "sqft": 4300,
+    "askingPrice": 2750000,
+    "listingType": "sale",
+    "buildingPsf": 664,
+    "areaPsf": 757,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "ready villa 3br |corner |single row |cash/bank",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 162,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 3400000,
+        "sqft": 2499,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 2750000,
+        "sqft": 4300,
+        "beds": 3
+      },
+      {
+        "source": "Listing avg",
+        "label": "Shomous Residential Complex · 3BR",
+        "date": "2026-12-02",
+        "price": 3000000,
+        "sqft": 2499,
+        "beds": 3
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180062107.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-sharjah-garden-city-shomous-residential-complex-180062107.html"
+    }
+  },
+  {
+    "id": "pf-180984308",
+    "title": "Masaar 3 | 3BR Townhouse | Best Price",
+    "building": "Masaar 3",
+    "community": "Al Menhaz",
+    "emirate": "Sharjah",
+    "type": "Townhouse",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 2290,
+    "askingPrice": 2399999,
+    "listingType": "sale",
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Masaar 3 | 3BR Townhouse | Best Price",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 320,
+    "comps": [],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-ruwaidat-suburb-masaar-3-180984308.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-ruwaidat-suburb-masaar-3-180984308.html"
+    },
+    "areaPsf": 1139
+  },
+  {
+    "id": "pf-180982766",
+    "title": "MASAAR 2 | FREEHOLD | RESALE",
+    "building": "Masaar 2",
+    "community": "Al Menhaz",
+    "emirate": "Sharjah",
+    "type": "Townhouse",
+    "beds": 2,
+    "baths": 4,
+    "sqft": 1856,
+    "askingPrice": 1700000,
+    "listingType": "sale",
+    "areaPsf": 991,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "MASAAR 2 | FREEHOLD | RESALE",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 319,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Phase 2 · 2BR",
+        "date": "2026-12-02",
+        "price": 2100000,
+        "sqft": 1854,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Lareen · 2BR",
+        "date": "2026-12-02",
+        "price": 2050000,
+        "sqft": 2025,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Lareen · 2BR",
+        "date": "2026-12-02",
+        "price": 2050000,
+        "sqft": 2025,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-ruwaidat-suburb-masaar-2-180982766.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-ruwaidat-suburb-masaar-2-180982766.html"
+    }
+  },
+  {
+    "id": "pf-180976821",
+    "title": "Investor Deal |OP Deal | High ROI",
+    "building": "Masaar 2",
+    "community": "Al Menhaz",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 4,
+    "baths": 6,
+    "sqft": 3443,
+    "askingPrice": 3500000,
+    "listingType": "sale",
+    "areaPsf": 1131,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Investor Deal |OP Deal | High ROI",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 319,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Lareen · 4BR",
+        "date": "2026-12-02",
+        "price": 4825000,
+        "sqft": 3765,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Lareen · 4BR",
+        "date": "2026-12-02",
+        "price": 3060000,
+        "sqft": 2559,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Phase 4 · 4BR",
+        "date": "2026-12-02",
+        "price": 4490000,
+        "sqft": 3800,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-ruwaidat-suburb-masaar-2-180976821.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-ruwaidat-suburb-masaar-2-180976821.html"
+    }
+  },
+  {
+    "id": "pf-180965069",
+    "title": "4BR Villa | Home Office & Garden | Lareen",
+    "building": "Lareen",
+    "community": "Al Menhaz",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 4,
+    "baths": 6,
+    "sqft": 3765,
+    "askingPrice": 4825000,
+    "listingType": "sale",
+    "buildingPsf": 1196,
+    "areaPsf": 1131,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "4BR Villa | Home Office & Garden | Lareen",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 239,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Masaar 2 · 4BR",
+        "date": "2026-12-02",
+        "price": 3500000,
+        "sqft": 3443,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Lareen · 4BR",
+        "date": "2026-12-02",
+        "price": 3060000,
+        "sqft": 2559,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Phase 4 · 4BR",
+        "date": "2026-12-02",
+        "price": 4490000,
+        "sqft": 3800,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-ruwaidat-suburb-masaar-3-lareen-180965069.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-ruwaidat-suburb-masaar-3-lareen-180965069.html"
+    }
+  },
+  {
+    "id": "pf-180964265",
+    "title": "4BR Townhouse | Private Garden | Lareen",
+    "building": "Lareen",
+    "community": "Al Menhaz",
+    "emirate": "Sharjah",
+    "type": "Townhouse",
+    "beds": 4,
+    "baths": 5,
+    "sqft": 2559,
+    "askingPrice": 3060000,
+    "listingType": "sale",
+    "buildingPsf": 1196,
+    "areaPsf": 1131,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "4BR Townhouse | Private Garden | Lareen",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 239,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Masaar 2 · 4BR",
+        "date": "2026-12-02",
+        "price": 3500000,
+        "sqft": 3443,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Lareen · 4BR",
+        "date": "2026-12-02",
+        "price": 4825000,
+        "sqft": 3765,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Phase 4 · 4BR",
+        "date": "2026-12-02",
+        "price": 4490000,
+        "sqft": 3800,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-ruwaidat-suburb-masaar-3-lareen-180964265.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-ruwaidat-suburb-masaar-3-lareen-180964265.html"
+    }
+  },
+  {
+    "id": "pf-180940888",
+    "title": "Spacious 4BR Villa | 5%DP | Gated Community |2%OFF",
+    "building": "Phase 4",
+    "community": "Al Menhaz",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 4,
+    "baths": 6,
+    "sqft": 3800,
+    "askingPrice": 4490000,
+    "listingType": "sale",
+    "areaPsf": 1131,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Spacious 4BR Villa | 5%DP | Gated Community |2%OFF",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 221,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Masaar 2 · 4BR",
+        "date": "2026-12-02",
+        "price": 3500000,
+        "sqft": 3443,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Lareen · 4BR",
+        "date": "2026-12-02",
+        "price": 4825000,
+        "sqft": 3765,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Lareen · 4BR",
+        "date": "2026-12-02",
+        "price": 3060000,
+        "sqft": 2559,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-ruwaidat-suburb-masaar-3-phase-4-180940888.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-ruwaidat-suburb-masaar-3-phase-4-180940888.html"
+    }
+  },
+  {
+    "id": "pf-180511959",
+    "title": "2BHK Townhouse | Spacious Layout | Smart Home",
+    "building": "Phase 2",
+    "community": "Al Menhaz",
+    "emirate": "Sharjah",
+    "type": "Townhouse",
+    "beds": 2,
+    "baths": 3,
+    "sqft": 1854,
+    "askingPrice": 2100000,
+    "listingType": "sale",
+    "areaPsf": 991,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "2BHK Townhouse | Spacious Layout | Smart Home",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 219,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Masaar 2 · 2BR",
+        "date": "2026-12-02",
+        "price": 1700000,
+        "sqft": 1856,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Lareen · 2BR",
+        "date": "2026-12-02",
+        "price": 2050000,
+        "sqft": 2025,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Lareen · 2BR",
+        "date": "2026-12-02",
+        "price": 2050000,
+        "sqft": 2025,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-ruwaidat-suburb-masaar-3-phase-2-180511959.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-ruwaidat-suburb-masaar-3-phase-2-180511959.html"
+    }
+  },
+  {
+    "id": "pf-180505793",
+    "title": "Signature 4BR |Private Pool |5%DP|Lagoons View",
+    "building": "Lareen",
+    "community": "Al Menhaz",
+    "emirate": "Sharjah",
+    "type": "Villa",
+    "beds": 4,
+    "baths": 6,
+    "sqft": 5200,
+    "askingPrice": 5250000,
+    "listingType": "sale",
+    "buildingPsf": 1196,
+    "areaPsf": 1131,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "Signature 4BR |Private Pool |5%DP|Lagoons View",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 239,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Masaar 2 · 4BR",
+        "date": "2026-12-02",
+        "price": 3500000,
+        "sqft": 3443,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Lareen · 4BR",
+        "date": "2026-12-02",
+        "price": 4825000,
+        "sqft": 3765,
+        "beds": 4
+      },
+      {
+        "source": "Listing avg",
+        "label": "Lareen · 4BR",
+        "date": "2026-12-02",
+        "price": 3060000,
+        "sqft": 2559,
+        "beds": 4
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-ruwaidat-suburb-masaar-3-lareen-180505793.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/villa-for-sale-sharjah-al-ruwaidat-suburb-masaar-3-lareen-180505793.html"
+    }
+  },
+  {
+    "id": "pf-180503994",
+    "title": "2BR+MAID-100% SLD FREE-NEAR DUBAI-LAST UNIT-CALL",
+    "building": "Lareen",
+    "community": "Al Menhaz",
+    "emirate": "Sharjah",
+    "type": "Townhouse",
+    "beds": 2,
+    "baths": 4,
+    "sqft": 2025,
+    "askingPrice": 2050000,
+    "listingType": "sale",
+    "areaPsf": 991,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "2BR+MAID-100% SLD FREE-NEAR DUBAI-LAST UNIT-CALL",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 239,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Masaar 2 · 2BR",
+        "date": "2026-12-02",
+        "price": 1700000,
+        "sqft": 1856,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Phase 2 · 2BR",
+        "date": "2026-12-02",
+        "price": 2100000,
+        "sqft": 1854,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Lareen · 2BR",
+        "date": "2026-12-02",
+        "price": 2050000,
+        "sqft": 2025,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-ruwaidat-suburb-masaar-3-lareen-180503994.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-ruwaidat-suburb-masaar-3-lareen-180503994.html"
+    }
+  },
+  {
+    "id": "pf-180503986",
+    "title": "2BR+MAID-100% SLD FREE-20% ONLY FOR 3 YEARS-CALL",
+    "building": "Lareen",
+    "community": "Al Menhaz",
+    "emirate": "Sharjah",
+    "type": "Townhouse",
+    "beds": 2,
+    "baths": 4,
+    "sqft": 2025,
+    "askingPrice": 2050000,
+    "listingType": "sale",
+    "areaPsf": 991,
+    "benchmarkSource": "Portal published",
+    "listedDate": "2026-12-02",
+    "relistCount": 0,
+    "keywords": [],
+    "description": "2BR+MAID-100% SLD FREE-20% ONLY FOR 3 YEARS-CALL",
+    "portals": [
+      "Property Finder"
+    ],
+    "agent": {
+      "name": "Listing agent",
+      "phone": ""
+    },
+    "imageHue": 239,
+    "comps": [
+      {
+        "source": "Listing avg",
+        "label": "Masaar 2 · 2BR",
+        "date": "2026-12-02",
+        "price": 1700000,
+        "sqft": 1856,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Phase 2 · 2BR",
+        "date": "2026-12-02",
+        "price": 2100000,
+        "sqft": 1854,
+        "beds": 2
+      },
+      {
+        "source": "Listing avg",
+        "label": "Lareen · 2BR",
+        "date": "2026-12-02",
+        "price": 2050000,
+        "sqft": 2025,
+        "beds": 2
+      }
+    ],
+    "firstSeen": "2026-12-02",
+    "sourceUrl": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-ruwaidat-suburb-masaar-3-lareen-180503986.html",
+    "sourceUrls": {
+      "Property Finder": "https://www.propertyfinder.ae/en/plp/buy/townhouse-for-sale-sharjah-al-ruwaidat-suburb-masaar-3-lareen-180503986.html"
+    }
+  }
+]

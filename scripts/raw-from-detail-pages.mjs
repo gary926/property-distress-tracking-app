@@ -51,7 +51,10 @@ export function parseRow(md, { id, url, community }) {
   // Villa/townhouse pages relabelled this field "Plot size" by 2026-11-18 (it was
   // "Area" on 11-11). Same field: the header repeats the same figure and PF's
   // own "Average size is" for the band is unchanged, so it stays comparable.
-  const sizeSqft = num(after(blocks, "Area") ?? after(blocks, "Plot size"));
+  // Some house pages (seen 2026-12-02, a JVC townhouse) state BOTH "Built-up area"
+  // and "Plot size", and they differ (3,731 vs 1,872 ft²). Built-up is what a psf
+  // benchmark compares, so it wins whenever it is present.
+  const sizeSqft = num(after(blocks, "Built-up area") ?? after(blocks, "Area") ?? after(blocks, "Plot size"));
   const propertyType = after(blocks, "Property Type");
   const bedrooms = beds(after(blocks, "Bedrooms"));
   const bathrooms = num(after(blocks, "Bathrooms")) ?? 1;
