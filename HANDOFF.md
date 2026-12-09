@@ -665,3 +665,32 @@ listing's 2,016), not a portal figure. Against PF's Al Tai 2-bed average (696)
 it is 1% above market. The email said so. Batch-derived building medians
 inside a single townhouse development are vulnerable to the same size effect
 that bed banding exists to remove.
+
+## Sweep 2026-12-09
+
+62 Property Finder sale listings (7 per area; 6 in the four Sharjah areas
+handled by one scraper; Al Rahmaniya only 3, page one is mostly land). This is
+fewer than the 110–118 of recent sweeps, on purpose: it keeps the per-listing
+plan near the routine's stated ~50–75 credits a day. 62/62 detail pages returned 200; 62/62 carry
+an area average (one page, a 7-bed Sharjah Garden City villa, has no PF
+average block and fell back to the band vote); 11 building sale figures
+(1 rejected); no disputed-band warnings. Price ÷ size matched the stated
+AED/ft² on every page. Bayut not attempted.
+
+This branch is built on the 12-02 branch (`busy-ramanujan-3jo1ef`), which, like
+every sweep branch since 09-12, never reached `main`.
+
+**Relisting hides the staleness signal.** The only digest deal (Watch, 30) was
+the Shomous 5-bed at AED 4,100,000 / 9,688 sqft "Plot size": the same unit
+flagged on 11-25, now on its **third** PF id (174216392 on 11-18, 177800653 on
+11-25, 184258387 today) at an unchanged price. Each relist is a new id, so the
+tracker sees a brand-new listing and can never count days on market or a
+relist. Matching on (community, building, beds, sqft) across sweeps would
+catch this and is a cheap partial answer to "The sweep cannot currently produce
+a deal". It is a scoring/identity change, so it was not made here.
+
+Also worth a look: page one of Tilal City (Masaar) and Al Tai (Nasma) were each
+a single agent's batch of near-identical 5-bed villas at 4,490–4,497 sqft but
+asking 556–1,094 AED/ft² for the same size in the same project. That spread
+looks like template listings rather than real pricing; treat batch-median
+building figures from such pages with suspicion.
